@@ -79,13 +79,12 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .s.part .pw{font:400 1.05em/1.3 var(--text);margin:0 0 .6em}
 .s.part h2{font-size:2.15em;margin:0 0 .45em}
 .s.part .ps{font:italic 400 1.2em/1.4 var(--title);margin:0;color:var(--soft)}
-.s.imprint{color:var(--soft)}
-.spread .s.imprint .hello{margin-top:calc(var(--ph)*.13)}
-.single .s.imprint .hello{margin-top:calc(var(--ph)*.05)}
-.s.imprint p{margin:0 0 .95em;max-width:27em;font-size:.9em;line-height:1.55;text-align:left}
-.s.imprint .hello{font:italic 400 1.62em/1.3 var(--title);color:var(--ink);margin-bottom:.85em;text-wrap:balance}
-.s.imprint .ed{margin:1.1em 0 0;font-size:.8em}
-@media (max-width:480px){.single .s.imprint .hello{font-size:1.34em;margin-top:calc(var(--ph)*.03)}.s.imprint p{margin-bottom:.8em}}
+.s.imprint .hello{font:italic 400 1.62em/1.3 var(--title);margin:0 0 .8em;text-wrap:balance;break-after:avoid}
+.spread .s.imprint .hello{margin-top:calc(var(--ph)*.055)}
+.single .s.imprint .hello{margin-top:calc(var(--ph)*.03)}
+.s.imprint .sig{font:italic 400 1.22em/1.3 var(--title);margin:0;break-before:avoid}
+.js .pages .s.imprint{font-size:calc(var(--fs)*.94)}
+@media (max-width:480px){.single .s.imprint .hello{font-size:1.34em}}
 .s.notes p{text-align:left}
 .s.notes a{text-decoration-color:var(--here);text-underline-offset:.18em}
 
@@ -166,8 +165,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .js .pages .stop{position:absolute;top:0;width:1px;height:1px;scroll-snap-align:start;scroll-snap-stop:always}
 .js .pages .s{position:absolute;top:0;height:var(--ph);width:var(--pw);padding:var(--mt) var(--mx) var(--mb);column-width:calc(var(--pw) - 2*var(--mx));column-gap:calc(2*var(--mx));column-fill:auto;font-size:var(--fs);line-height:var(--lh);--fig:calc(var(--ph)*.36)}
 .js .pages .s header{padding-top:calc(var(--ph)*.055)}
-.js .pages.just .s p:not(.lines,.q,.alone,.ps,.pw,.cn){text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 3}
-.js .pages.just :is(.notes,.imprint,.log) p{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}
+.js .pages.just .s p:not(.lines,.q,.alone,.ps,.pw,.cn,.hello,.sig){text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 3}
+.js .pages.just :is(.notes,.log) p{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}
 .js .pages .no{position:absolute;bottom:calc(var(--mb)*.38);width:var(--pw);text-align:center;font-size:14.5px;line-height:1;color:var(--soft);font-variant-numeric:tabular-nums;pointer-events:none}
 .js .pages .run{position:absolute;top:calc(var(--mt)*.42);width:var(--pw);padding:0 var(--mx);text-align:center;font:italic 400 15.5px/1.2 var(--title);color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
 .open>.run,.open>.no{z-index:1}
@@ -317,7 +316,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
   <section class="p" aria-labelledby="h4"><svg aria-hidden="true"></svg><h2 id="h4"><small>Part Four</small>Nothing Left to Fix</h2><p class="ps">Living Well Once the Pressure Is Gone</p><ol><li data-c="46"><a href="#chapter-46"><span>46</span><b>Hands on Hips</b></a></li><li data-c="47"><a href="#chapter-47"><span>47</span><b>The Window in Room Seven</b></a></li><li data-c="48"><a href="#chapter-48"><span>48</span><b>Eleven Seconds a Day</b></a></li><li data-c="49"><a href="#chapter-49"><span>49</span><b>Remarks: None</b></a></li><li data-c="50"><a href="#chapter-50"><span>50</span><b>You Can Still Make It</b></a></li><li data-c="51"><a href="#chapter-51"><span>51</span><b>Nobody Is Holding It</b></a></li><li data-c="52"><a href="#chapter-52"><span>52</span><b>The Mountain Does That</b></a></li><li data-c="53"><a href="#chapter-53"><span>53</span><b>Ten Metres Further to the Left</b></a></li><li data-c="54"><a href="#chapter-54"><span>54</span><b>And Then Life Continues</b></a></li></ol></section>
  </nav>
  <footer class="base">
-  <p>A book by E. Hostettler. The people and places are invented. These pages are company, not medical advice. If something weighs too much, please talk to a doctor or to somebody you trust.</p>
+  <p>A book by E. Hostettler. First edition, created in Switzerland. The people and places are invented. These pages are company, not medical advice. If something weighs too much, please talk to a doctor or to somebody you trust.</p>
   <p><a href="#about">About this book</a><br>Other projects: <a href="https://project-eric.ch/">project-eric.ch</a></p>
  </footer>
 </div>
@@ -335,17 +334,22 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
    <div class="view" id="view" tabindex="-1">
 <main class="book" id="book">
 <section class="s imprint" id="welcome" aria-label="Welcome" data-t="Welcome">
-<p class="hello">Welcome.<br>You can put down your bags here.</p>
-<p>There is no right way to read this book. Begin at the front, or open it somewhere in the middle and stay for one chapter.</p>
-<p>If a sentence does you good, pass it on, and tell people where you found it.</p>
-<p>The people and places are invented. Any resemblance to your own kitchen is a coincidence.</p>
-<p>These pages are company, not medical advice. If something weighs too much, please talk to a doctor or to somebody you trust.</p>
-<p class="ed">First edition, created in Switzerland</p>
+<p class="hello">Welcome.<br>You can put your bags down here.</p>
+<p>Before you’ve even had your morning coffee, the world has already found a hundred ways to get your attention. Companies compete for it, videos get shorter so that more of them fit into the same head, and somebody you know would like your honest opinion, as long as it’s the right one. Everyone wants a little piece of you.</p>
+<p>And in all that noise, it’s easy to lose track of what’s actually going on in your own life. The quiet voices are the first to go unheard: the child who has been waiting since lunch to tell you something, the friend who says “I’m fine” a little too quickly, and sometimes your own. None of them sends a reminder. And yet they’re the biggest thing you could miss.</p>
+<p>Maybe you’ve been carrying a few things for too long. Other people’s expectations, worries about things you cannot change, or the feeling that you should somehow be doing better.</p>
+<p>Well, you can put some of that down here.</p>
+<p>This book won’t tell you how to become someone else or how to build a perfect life. It might simply help you see what belongs to you, what can wait, and what was never yours. That leaves you a hand free for the people who matter, and gives you a steadier step on your own path.</p>
+<p>Take your time. Skip a page if you like. You don’t have to agree with everything. There’s no finish line.</p>
+<p>And if some things feel too heavy to work through alone, talk to someone you trust, or to a doctor.</p>
+<p>For now, there’s nowhere else you need to be.</p>
+<p>I’m glad you’re here.</p>
+<p class="sig">E. Hostettler</p>
 </section>
 
 <section class="s part" id="part-1" aria-labelledby="p1" data-t="It’s Just Noise"><figure><img src="img/motif1.webp" alt="Drawing of circles that overlap around a grey centre." width="860" height="725" loading="lazy" decoding="async" style="--w:38;--r:1.186"></figure><p class="pw">Part One</p><h2 id="p1">It’s Just Noise</h2><p class="ps">Understanding Modern Overwhelm<br>Without Blaming Yourself</p></section>
 
-<article class="s ch" id="chapter-1" aria-labelledby="c1" data-n="1" data-w="942" data-t="Your Hands Are Full"><header><p class="cn">Chapter 1</p><h3 id="c1">Your Hands Are Full</h3></header>
+<article class="s ch" id="chapter-1" aria-labelledby="c1" data-n="1" data-w="944" data-t="Your Hands Are Full"><header><p class="cn">Chapter 1</p><h3 id="c1">Your Hands Are Full</h3></header>
 <p>It is a quarter past seven, and you are standing at your own front door with a heavy shopping bag in each hand. The key is already in the lock. You try to turn it with two fingers. You try the handle with your elbow. The door stays shut.</p>
 <p>At no point do you conclude that you are bad at doors. You put down a bag, turn the key, and go inside.</p>
 <p>Ten minutes later your coat is on its hook and your hands are empty. From the kitchen, someone you love asks what you would like for dinner. There are two possible answers, rice and pasta, and you like them both. You open your mouth and hear yourself say, “Can I get back to you on that?”</p>
@@ -354,7 +358,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>Every shop gives you a receipt. Here is the one for today.</p>
 <table class="receipt" role="table"><caption>An ordinary Tuesday</caption><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">06:40</th><td role="cell">Eleven messages since last night. Which of them matter?</td></tr><tr role="row"><th scope="row" role="rowheader">07:20</th><td role="cell">Can you bring a cake on Friday?</td></tr><tr role="row"><th scope="row" role="rowheader">08:05</th><td role="cell">Your parcel could not be delivered. Tomorrow, a neighbour, or the collection point?</td></tr><tr role="row"><th scope="row" role="rowheader">09:30</th><td role="cell">Accept all, reject all, or manage your preferences?</td></tr><tr role="row"><th scope="row" role="rowheader">10:10</th><td role="cell">Do you have a second?</td></tr><tr role="row"><th scope="row" role="rowheader">12:25</th><td role="cell">Soup, salad, or whatever you had yesterday?</td></tr><tr role="row"><th scope="row" role="rowheader">14:00</th><td role="cell">How satisfied were you with us, on a scale from zero to ten?</td></tr><tr role="row"><th scope="row" role="rowheader">15:35</th><td role="cell">Interest rates are moving again. Should you be doing something?</td></tr><tr role="row"><th scope="row" role="rowheader">17:50</th><td role="cell">Forty-one photos of a birthday party. Is a heart enough?</td></tr><tr role="row"><th scope="row" role="rowheader">19:25</th><td role="cell">What would you like for dinner?</td></tr><tr role="row" class=sum><th scope="row" role="rowheader"><strong>Total</strong></th><td role="cell"><strong>61 small questions</strong></td></tr></tbody></table>
 <p>I have left out the other fifty-one, because you know them.</p>
-<p>None of these questions is heavy. Some were even pleasant, because it is nice to be asked. This is why people often describe feeling tired without being able to point to a single cause. There is no single cause. You can search a heavy bag for a long time without finding the one thing that makes it heavy.</p>
+<p>Some of these questions were even pleasant, because it is nice to be asked. None of them is heavy. This is why people often describe feeling tired without being able to point to a single cause. There is no single cause. You can search a heavy bag for a long time without finding the one thing that makes it heavy.</p>
 <p>But every small question asks to be evaluated, filtered, and responded to.</p>
 <figure><img src="img/head.webp" alt="Pencil drawing of a head in profile with the words input, choice, response." width="750" height="820" loading="lazy" decoding="async" style="--w:39;--r:0.915"></figure>
 <p>What is often overlooked is that evaluation itself is work. Even the message you delete has to be taken off the shelf, turned over, and put back. And much of what you picked up today was never put back. The parcel is still somewhere. Friday still has no cake. You said “later” to both of them, and later turns out to be the biggest bag of all.</p>
@@ -373,7 +377,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>You leave item sixty-two at the door, go into the kitchen, and say, “Pasta.”</p>
 <p>The water is already boiling.</p></article>
 
-<article class="s ch" id="chapter-2" aria-labelledby="c2" data-n="2" data-w="1044" data-t="Somebody Moved the Weight"><header><p class="cn">Chapter 2</p><h3 id="c2">Somebody Moved the Weight</h3></header>
+<article class="s ch" id="chapter-2" aria-labelledby="c2" data-n="2" data-w="1047" data-t="Somebody Moved the Weight"><header><p class="cn">Chapter 2</p><h3 id="c2">Somebody Moved the Weight</h3></header>
 <p>You are looking for your passport and find an old calendar instead.</p>
 <p>It is the paper kind, from a time when telephones still had buttons, and it is full. In a single week in June you worked four days, moved house, danced at a wedding, and painted a kitchen. On the Thursday, in your own handwriting, it also says “piano lesson,” underlined twice.</p>
 <p>You turn the pages as if this were the photo album of a very energetic relative. Then you think of today. Today has one appointment in it, at four o’clock, and you have been getting ready for it since breakfast. <em>What happened to me?</em></p>
@@ -385,7 +389,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <h4>The Second Job</h4>
 <p>The piece itself has hardly changed. There was work in that June too, and there were bills, relatives, and a kitchen. But work ended. The post came once a day, and the news was over in fifteen minutes. You painted that kitchen for nine hours, and the only question that reached you all day was whether it needed a second coat.</p>
 <p>Today a request can arrive at any hour. A conversation can continue without ending. A piece of news can follow you from room to room. Even the film you watch in order to relax would like to know, before the music has stopped, how many stars it deserves. What looks like leisure is often an active form of processing.</p>
-<p>So what people call “life” now includes a second layer that is easy to overlook. You play the piece, and with one ear you are already listening for the next change of beat. You are not only doing tasks. You are constantly sorting the meaning of what arrives. It is a job of its own, and it is not in any calendar.</p>
+<p>So what people call “life” now includes a second layer that is easy to overlook. You play the piece, and with one ear you are already listening for the next change of beat. You are not only doing tasks. You are constantly sorting what arrives and working out what it means. It is a job of its own, and it is not in any calendar.</p>
 <p>Many people respond by trying to become more efficient. They tighten routines. They search for better tools. They learn to play faster, and for about a week it works. But a message answered within two minutes brings the next one within four, and the weight slides down another notch. The core issue is not how fast you play. It is exposure. The metronome goes with you now. It ticks in the kitchen, on the stairs, and next to the bed.</p>
 <p>Anyone who has lived with a metronome for long enough goes on hearing it when it has stopped. You may know this from your phone, which sometimes buzzes in your pocket without having buzzed at all. The mind checks more often. It seeks more updates. It tries to prevent surprise. This is not irrational. It is a normal response to rapid change. But vigilance uses the same resources that are needed for clarity, patience, and self-control.</p>
 <p>So people often notice a change in temperament. Less tolerance for friction. Less curiosity. More urgency. By evening, patience is usually the first to go home. This is not a moral failure. It is the predictable result of a system under load.</p>
@@ -547,7 +551,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>You take out your phone and write three sentences. The first one is “Sorry for the late reply.” It takes a minute, just as it would have on the first evening. Her answer is there before you have put the phone away. She is sorry too.</p>
 <p>She thought it was her turn.</p></article>
 
-<article class="s ch" id="chapter-9" aria-labelledby="c9" data-n="9" data-w="827" data-t="The Myth of Catching Up"><header><p class="cn">Chapter 9</p><h3 id="c9">The Myth of Catching Up</h3></header>
+<article class="s ch" id="chapter-9" aria-labelledby="c9" data-n="9" data-w="830" data-t="The Myth of Catching Up"><header><p class="cn">Chapter 9</p><h3 id="c9">The Myth of Catching Up</h3></header>
 <p>It is Tuesday evening, twenty past nine, and your inbox is empty. You have not seen it like this for two years, and you sit in front of it for a while, as if it were a view. Then you go to the kitchen and drink a glass of water. When you come back, there are three new messages. Two of them are replies to your replies. The third would like to know how satisfied you were.</p>
 <p>Many people carry a quiet belief that things will feel better once they catch up. Once all the emails are answered. Once the decisions are made. Once life is properly organized. The belief is understandable, because it promises an endpoint and a return to balance. You have just been there. It lasted as long as a glass of water.</p>
 <p>Catching up makes sense where things have an end. Work stops at a certain hour. The post comes once a day. A project is finished, and everybody goes out for dinner. There you can fall behind, and there you can catch up again. Where the input never stops, the boundary dissolves. There is always one more update, one more opinion, one more opportunity to respond. Effort increases, and completion stays out of reach.</p>
@@ -562,7 +566,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>This does not happen because people are failing. It happens because the hill was never made for arriving.</p>
 <h4>The Size of the Stone</h4>
 <p>There is one difference between Sisyphus and you. The gods chose his stone. You have a say in yours. So there is a more accurate question than when you will be finished: how large a stone can you push today, and again tomorrow?</p>
-<p>The answer changes. Capacity varies with the season, the context, and the state you are in. A stone that was easy in June can be too heavy in November, without having gained a gram. Treating capacity as fixed creates unnecessary strain. Choosing a smaller stone does not mean giving up. It means adjusting the model.</p>
+<p>The answer changes. Capacity varies with the season, the context, and the state you are in. A stone that was easy in June can be too heavy in November, without having gained a gram. Treating capacity as fixed creates unnecessary strain. Choosing a smaller stone does not mean giving up. It means taking one that fits the day.</p>
 <h4>The Way Down</h4>
 <p>Albert Camus once wrote an essay about Sisyphus, and what interested him most was the way back down. The stone has rolled away, and Sisyphus walks after it. Camus concluded that one must imagine him happy. On a Tuesday evening, that may be asking a little much. But this much is certain: the stone is at the bottom already, it will not roll any further, however slowly he walks, and on the whole way down his hands are empty.</p>
 <p>If rest has to wait until everything is finished, it never comes. On the way down, it comes every time. Relief does not always come from finishing more. It often comes from carrying less. You do not need to abandon effort. You need a different relationship with it.</p>
@@ -616,11 +620,11 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>On the train home, your phone buzzes. Your brother wants to know whether you still have his drill. Your thumb is already on its way. You feel the seat beneath you, and you breathe out, a little longer than usual. Then the phone buzzes again. “Never mind,” he writes.</p>
 <p>He has found it.</p></article>
 
-<article class="s ch" id="chapter-12" aria-labelledby="c12" data-n="12" data-w="732" data-t="Just for Now"><header><p class="cn">Chapter 12</p><h3 id="c12">Just for Now</h3></header>
+<article class="s ch" id="chapter-12" aria-labelledby="c12" data-n="12" data-w="741" data-t="Just for Now"><header><p class="cn">Chapter 12</p><h3 id="c12">Just for Now</h3></header>
 <p>When you come home from the sea, the door opens only halfway. Something is standing behind it. You know what it is, because it has been standing there since March: the lamp that needs to be repaired. You turn sideways, pull in your stomach, and lift your suitcase over a box of books.</p>
 <p>After a few days away, you see your own hallway as a stranger would. There is the lamp. There is the bag of clothes for charity, the parcel for the neighbour, the box of books that you have promised to your brother, and a picture that is waiting for his drill. None of these things lives here. Each of them was put down by somebody with full hands, and always with the same three words: just for now.</p>
 <p>The mind has a hallway too. Many people move through their days with the quiet assumption that whatever appears must be taken in immediately. Responsibilities arrive. Requests surface. Possibilities present themselves. The default response is to put them down inside until a decision can be made. This is rarely questioned. It feels responsible. It feels adult. It feels necessary. Under sustained pressure, however, it becomes one of the primary sources of overload.</p>
-<p>There is an important distinction between noticing something and holding it. Noticing is informational. Holding is relational. What you notice passes through the hallway. What you hold moves in, and from then on you have to walk around it.</p>
+<p>There is an important distinction between noticing something and holding it. Noticing something means knowing about it. Holding it means feeling responsible for it. What you notice passes through the hallway. What you hold moves in, and from then on you have to walk around it.</p>
 <p>Modern life encourages holding by default. Messages stay visible. Tasks remain open. Ideas are saved “for later.” The mind becomes a storage space rather than a passage. This is not because people lack boundaries. It is because systems are designed to prevent closure. They deliver at any hour, and they never collect anything.</p>
 <p>Over time, this creates a sense of weight that is difficult to explain. Nothing in particular feels overwhelming. Everything together does. Nobody has ever been defeated by a lamp.</p>
 <h4>Walking Sideways</h4>
@@ -632,13 +636,13 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>Take a moment to identify one thing that you have been mentally holding and that does not require attention this week. Not something unimportant. Something that can wait. Name it quietly. Then make a clear internal statement: “This does not need my attention right now.”</p>
 <p>That is how you carry something down to the cellar. You do not repair it, and you do not throw it away. No reminder is required, and no plan. You may even forget it down there. The value of this practice is not in remembering later. It is in releasing now. Some people notice immediate lightness. Others notice nothing. Both are acceptable.</p>
 <h4>Closure Without Completion</h4>
-<p>The mind responds to clarity of status. When something is clearly postponed, it stops requesting attention. When it is vaguely pending, it stays active. A broken lamp in the cellar is a broken lamp. A broken lamp in the hallway is a question, every time you walk past it.</p>
+<p>The mind likes to know where a thing stands. When something is clearly postponed, it stops requesting attention. When it is vaguely pending, it stays active. A broken lamp in the cellar is a broken lamp. A broken lamp in the hallway is a question, every time you walk past it.</p>
 <p>Deliberate release provides closure without completion. This is one of the least discussed ways to reduce mental load. You are allowed to choose what you carry. Not everything that enters awareness deserves a place in attention, and not everything that comes through the door has to live in the hallway.</p>
 <p>Holding is optional, and release does not require justification. Reducing what you carry, even slightly, changes how the rest is experienced.</p>
 <p>You put down your suitcase, pick up the lamp, and carry it to the cellar. Then you come back up the stairs and push the door.</p>
 <p>It opens all the way.</p></article>
 
-<article class="s ch" id="chapter-13" aria-labelledby="c13" data-n="13" data-w="660" data-t="You Cannot Stir Water Clear"><header><p class="cn">Chapter 13</p><h3 id="c13">You Cannot Stir Water Clear</h3></header>
+<article class="s ch" id="chapter-13" aria-labelledby="c13" data-n="13" data-w="657" data-t="You Cannot Stir Water Clear"><header><p class="cn">Chapter 13</p><h3 id="c13">You Cannot Stir Water Clear</h3></header>
 <p>On Sunday your brother comes to collect his box of books, and he has brought your niece. She has a gap where the loose tooth used to be, and she is holding a jam jar in both hands. “There is an animal in it,” she says. You bend down and look. You see brown water.</p>
 <p>You hold the jar up to the light and turn it. You shake it a little. Finally you take a spoon and stir. Each time, you see less. Your niece watches for a while. Then she takes the spoon out of your hand and puts the jar on the table.</p>
 <p>In many environments, delay is treated as a failure. Quick responses are praised. Immediate decisions are rewarded. Hesitation is often interpreted as weakness or avoidance. This makes waiting feel risky. And so, when something is not clear, we stir.</p>
@@ -649,7 +653,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>Many experienced decision-makers rely on this principle quietly. They do less at the right time rather than more at the wrong time. The principle is old. More than two thousand years ago, Lao Tzu asked who could make muddy water clear. His answer was to let it be still.</p>
 <h4>A Small Practice: “Not Now”</h4>
 <p>The phrase “I should decide” often increases pressure. It sounds responsible, and it works like the spoon. Every time you repeat it, you see a little less.</p>
-<p>The next time you notice internal pressure to decide, you might replace the demand with a different statement. “Not now” rather than “I should.” Notice the effect on your body and attention. You are not committing to future action. You are changing the internal posture of the moment. You are taking out the spoon.</p>
+<p>The next time you notice internal pressure to decide, you might replace the demand with a different statement. “Not now” rather than “I should.” Notice the effect on your body and attention. You are not committing to future action. You are only changing your posture. You are taking out the spoon.</p>
 <p>Sometimes this softens resistance. Sometimes it reveals clarity. Sometimes it simply reduces noise. No outcome is required.</p>
 <h4>Why the Water Clears</h4>
 <p>Clarity depends on state. When pressure is high, judgment narrows. When pressure lowers, perspective widens. Waiting allows this shift to occur naturally. This is why decisions made after rest often feel more accurate. Rest does not create the answers. It removes the interference. Nobody has to pour clear water into the jar. The water was clear from the beginning, and the mud only has to sink.</p>
@@ -722,7 +726,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>In the evening, you sit down at the table and read the letter once more. Every word is sharp. It still does not say what you should do. But the grey smudge at the bottom was not the cat. It is a line in very small writing.</p>
 <p>“There is no hurry. Tell me when the lavender is in flower.”</p></article>
 
-<article class="s ch" id="chapter-17" aria-labelledby="c17" data-n="17" data-w="892" data-t="I Can Hear You Thinking"><header><p class="cn">Chapter 17</p><h3 id="c17">I Can Hear You Thinking</h3></header>
+<article class="s ch" id="chapter-17" aria-labelledby="c17" data-n="17" data-w="896" data-t="I Can Hear You Thinking"><header><p class="cn">Chapter 17</p><h3 id="c17">I Can Hear You Thinking</h3></header>
 <p>There is no hurry, the letter says. So you decide to be thorough.</p>
 <p>One evening in December, you sit down at the table, draw a line down the middle of a sheet of paper, and write “For” on one side and “Against” on the other.</p>
 <table class="two"><thead><tr><th scope="col">For</th><th scope="col">Against</th></tr></thead><tbody><tr><td><em>The sea</em></td><td><em>The sea in January</em></td></tr><tr><td><em>Breakfast with a view</em></td><td><em>Breakfast for forty-two</em></td></tr><tr><td><em>No more Mondays</em></td><td><em>No more Sundays</em></td></tr><tr><td><em>Being together all day</em></td><td><em>Being together all day</em></td></tr><tr><td><em>The cat</em></td><td><em>The cat</em></td></tr></tbody></table>
@@ -737,7 +741,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>When so much is held at once, the mind cannot establish hierarchy. Everything feels equally important, equally risky, equally unfinished. Additional thinking does not resolve this. It adds reason number forty-seven. At a certain point, clarity does not fail because of ignorance. It fails because of accumulation.</p>
 <h4>In, Out</h4>
 <p>Under accumulation, thinking tends to repeat itself. The same points are reconsidered. The same doubts reappear. A new angle feels briefly promising, then collapses back into uncertainty. Your thumb has been doing it all evening. One click, and the tip comes out. One more, and it is gone again. It sounds like work, but every second click takes you back to where you were. And a pen that is clicking does not write.</p>
-<p>This is not a sign of poor reasoning. It is a sign that reasoning has lost its ordering function. People often call it indecisiveness. In reality, the system is overloaded.</p>
+<p>This is not a sign of poor reasoning. It is a sign that reasoning can no longer put things in order. People often call it indecisiveness. In reality, the system is overloaded.</p>
 <p>Nor is any of this an argument against thinking. It is an argument against clicking. More thought does not reliably produce better judgment. Better conditions do, and the more complex the decision, the more this matters.</p>
 <p>Most people try harder all the same. Trying harder adds pressure, and under pressure thinking shifts from exploration to control. Open questions become hard to bear. You no longer want to understand the matter. You want it to be over, and that makes clarity less likely, not more.</p>
 <p>Inside every pen of this kind there is a small spring. The harder you press, the harder it presses back. It is not being difficult. It is being pressed.</p>
@@ -745,7 +749,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <figure><img src="img/spring.webp" alt="Pencil drawing of a spring on a rod, pressed against a wall, with an arrow in the direction of the pressure." width="860" height="261" loading="lazy" decoding="async" style="--w:71;--r:3.295"></figure>
 <h4>While Looking for Something Else</h4>
 <p>Clarity often emerges when thinking pauses, not when it accelerates. Pauses allow information to settle, and they create space for distinctions to appear without force. This is why insights frequently arrive away from the decision itself. On a walk. In the shower. While you are looking for something else. These are not accidents. They are consequences of reduced load.</p>
-<p>So when clarity does not arrive, it can help to ask something else. “What am I missing?” leads straight to reason number forty-eight. A more useful question is “What am I already holding that prevents this from settling?” It does not demand an answer. It redirects attention from effort to structure, and often that redirection is enough to change the quality of the moment. Clarity improves not by adding more thought, but by reducing what demands it.</p>
+<p>So when clarity does not arrive, it can help to ask something else. “What am I missing?” leads straight to reason number forty-eight. A more useful question is “What am I already holding that prevents this from settling?” It does not demand an answer. It turns your attention from trying harder to carrying less, and often that is enough to change the quality of the moment. Clarity improves not by adding more thought, but by reducing what demands it.</p>
 <p>Towards eleven, you begin to take the pen apart, as people do when they are thinking hard. The spring jumps out and disappears under the sofa. You lie down on the floor with a torch. You find a marble. You do not find the spring.</p>
 <p>“What are you doing now?” asks the voice, this time from above.</p>
 <p>“Nothing,” you say. It is almost true, and perhaps that is why it comes to you now. For a month, the two of you have talked about the roof, the winters, and breakfast for forty-two. You have never simply asked.</p>
@@ -885,11 +889,11 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>There are two kinds of bear. The first lives in the woods. He is large, he can be dangerous, and he is mostly looking for berries. The second lives in your head. He comes at night, with a knife in one paw and a revolver in the other.</p>
 <p>The first bear is practical risk. It concerns what is likely to happen given current conditions, constraints, and capacity. The second bear is theoretical risk. It accounts for everything that could go wrong in every possible scenario, and that is why the second bear is always better armed.</p>
 <p>Keeping many options open reduces theoretical risk. It often increases practical risk. Somebody who meets a real bear and wants to keep every option open, running, climbing, and playing dead, ends up standing there.</p>
-<p>Attention becomes divided. Follow-through weakens. Signals blur. The result is not safety, but delay and diffusion.</p>
+<p>Attention becomes divided. Follow-through weakens. Signals blur. The result is not safety, but delay and confusion.</p>
 <figure><img src="img/bear.webp" alt="Pencil drawing of a man who meets a bear and imagines a bear with a revolver and a knife." width="686" height="820" loading="lazy" decoding="async" style="--w:36;--r:0.837"></figure>
 <h4>When He Comes</h4>
 <p>It is worth noticing when the second bear turns up. As long as there was a question mark behind August, you slept perfectly well. He came after the tick.</p>
-<p>Narrowing options creates a sense of exposure. Once an option is closed, responsibility becomes more visible. There is less room to revise the past. The decision feels more real. This discomfort is often mistaken for danger. In reality, it is the experience of commitment entering awareness. The bear does not mean that something is wrong with August. He means that August is going to happen. Discomfort alone is not a reliable indicator of risk.</p>
+<p>Narrowing options creates a sense of exposure. Once an option is closed, responsibility becomes more visible. There is less room to change your mind. The decision feels more real. This discomfort is often mistaken for danger. In reality, it is the experience of commitment entering awareness. The bear does not mean that something is wrong with August. He means that August is going to happen. Discomfort alone is not a reliable indicator of risk.</p>
 <p>At a quarter to four, you even begin to miss a summer in the mountains that neither of you had ever planned. Many options are kept open not because they are likely, but because they are imaginable. The mind generates alternative futures easily, and each one carries a small emotional charge. Closing an option feels like abandoning a future, even when that future was never probable. This response is natural. It does not need to be obeyed.</p>
 <h4>Four Questions for a Bear</h4>
 <p>The four questions do not eliminate risk. They help you see which bear you are dealing with: whether your judgment is reliable right now, what is actually at stake, whether the question is yours, and whether the conditions are right.</p>
@@ -1156,8 +1160,8 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>Before movement, confidence tends to be imagined. It is projected into the future as something that will arrive once enough thinking has been done. In practice, it rarely does. What arrives instead is familiarity, and it grows from exposure, not resolution. From seeing how something behaves once it is in motion. From learning its edges through contact rather than anticipation. Nobody could have explained to you in the yard how wide this van is. After two kilometres and one rubbish bin, you know.</p>
 <p>Requiring confidence before movement creates a quiet standoff. You are waiting for the light, and the light is waiting for you. Nothing moves because nothing has yet earned trust. Trust cannot form because nothing has moved. And so the pressure returns. The system begins scanning for reassurance that cannot be found internally. Thought becomes circular. Options remain abstract.</p>
 <h4>Five Metres</h4>
-<p>This is not hesitation. It is a mismatch of sequence. And it does not mean moving recklessly. Nobody is asking you to drive through a red light. You are being asked to roll forward by five metres. Confidence is a byproduct, not a gatekeeper. It follows experience. It does not authorize it.</p>
-<p>Where confidence is not to be had, orientation is enough. It does not promise outcomes. It answers the question of where motion would belong, not whether it will succeed.</p>
+<p>This is not hesitation. It is only the wrong order. And putting it right does not mean moving recklessly. Nobody is asking you to drive through a red light. You are being asked to roll forward by five metres. Confidence is a byproduct, not a gatekeeper. It follows experience. It does not authorize it.</p>
+<p>Where confidence is not to be had, orientation is enough. It does not promise outcomes. It tells you which way to move, not whether you will succeed.</p>
 <p>You do not need to feel sure to move. You need to feel aligned enough to try. Confidence will catch up later, quietly, once there is something real to respond to.</p>
 <p>You start the engine. The gull leaves. You let the van roll up to the line, metre by metre. The old man waits with you, and you both look up.</p>
 <p>Green.</p></article>
@@ -1170,7 +1174,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>“What do you know, then?” asks your brother.</p>
 <p>The sculptor lays his palm on the stone. “That he wants to go that way,” he says, and nods towards the sea.</p>
 <p>Direction is often mistaken for a conclusion. People imagine it as a clear image of the future, fully formed and stable. Something that resolves uncertainty rather than coexists with it. In reality, it appears much earlier than that. It shows up as a subtle pull rather than a plan.</p>
-<p>A sense that movement in one direction would feel less distorted than movement in another. Not easier. Just more coherent.</p>
+<p>A sense that movement in one direction would feel less forced than movement in another. Not easier. Just more coherent.</p>
 <figure><img src="img/statue.webp" alt="Pencil drawing of a statue on its pedestal, half of it finished, half of it still rough stone, with a scaffold and a ladder." width="656" height="820" loading="lazy" decoding="async" style="--w:38;--r:0.800"></figure>
 <h4>Where It Does Not Hurt</h4>
 <p>Stone has a grain, the sculptor explains, just as wood does. If you strike with it, a piece comes away cleanly, almost by itself. If you strike against it, the stone splinters, and your elbow hurts until Sunday. He cannot say what the captain will look like. He can only say where it does not hurt.</p>
@@ -1188,7 +1192,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>“Never,” says his wife. “That little one will never knock over the big one.”</p>
 <p>“Of course it will,” says your brother.</p>
 <p>After that, the whole dining room thinks about it. A retired engineer from room seven needs three napkins for his calculation. Two ladies bet a pudding. After an hour there are four opinions, and six blocks are still standing there.</p>
-<p>When clarity is strained, thinking often feels like the safest response. It stays internal. It avoids consequence. It appears responsible. But thought has limits, especially when it begins repeating itself without producing new information. At that point, thinking is no longer exploratory. It is circulatory. On the third napkin, the engineer is back where he was on the first.</p>
+<p>When clarity is strained, thinking often feels like the safest response. It stays internal. It avoids consequence. It appears responsible. But thought has limits, especially when it begins repeating itself without producing new information. At that point, thinking is no longer exploratory. It is circular. On the third napkin, the engineer is back where he was on the first.</p>
 <h4>One Finger</h4>
 <p>Your niece has been listening politely. Now she kneels down and gives the smallest block a push with one finger. It tips against the second, and the second against the third. It sounds like somebody coming up the stairs who gets heavier with every step. The last one falls with a bang that makes the cat leave the room.</p>
 <p>Small motion interrupts the loop. Not by resolving questions, but by changing the conditions under which they are held. Once something moves, even slightly, it produces feedback. The abstract becomes specific. The imagined becomes observable.</p>
@@ -1223,7 +1227,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>Then it is your turn. You put the key to the rooms under the roof on the counter, and you think it over.</p>
 <p>“One more month,” you say. “If we may.”</p></article>
 
-<article class="s ch" id="chapter-37" aria-labelledby="c37" data-n="37" data-w="487" data-t="Thank You All for Coming"><header><p class="cn">Chapter 37</p><h3 id="c37">Thank You All for Coming</h3></header>
+<article class="s ch" id="chapter-37" aria-labelledby="c37" data-n="37" data-w="493" data-t="Thank You All for Coming"><header><p class="cn">Chapter 37</p><h3 id="c37">Thank You All for Coming</h3></header>
 <p>In September, while you are hanging up the washing behind the hotel, you hold a press conference. “Thank you all for coming,” you say in your head, somewhere between the second sheet and the third. “I would like to make a statement regarding September.” At once, all the hands go up. Why now? Why the sea? Is this a crisis? Will there be consequences for the sofa? The lady in the front row looks a little like your aunt.</p>
 <p>You answer every question, calmly and in whole sentences. By the last pillowcase, you have a position. Apart from the gulls, nobody has been there.</p>
 <p>Movement often attracts questions, not only from others, but from within. There is a quiet pressure to narrate it as it happens. To justify it. To frame it as intentional, strategic, or necessary. This pressure can make even gentle motion feel heavier than it is.</p>
@@ -1234,7 +1238,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>What has been said into a microphone is difficult to take back. And not all movement needs an audience. Much of what restores alignment does so privately. It unfolds before it has language. When explained too early, it can feel distorted, as if something provisional has been treated as permanent.</p>
 <h4>No Comment</h4>
 <p>You are allowed to move without clarity about how to describe it. Explanation often arrives after movement has proven itself useful. Before that, it is speculation. It fills in gaps that do not yet need filling.</p>
-<p>This does not mean avoiding communication. It means respecting sequence. You do not owe coherence before experience has accumulated. You do not need a narrative to justify a change that is still testing its shape. “We do not know yet” is a complete sentence. So is “We like it here.”</p>
+<p>This does not mean avoiding communication. It means getting the order right. You do not owe anybody a finished story before you have lived it. You do not need a narrative to justify a change that is still finding its shape. “We do not know yet” is a complete sentence. So is “We like it here.”</p>
 <p>When movement is quiet, it remains flexible. When it is narrated too soon, it hardens. Letting it remain unnamed for a while allows you to sense its effects without interference, and to notice whether it increases steadiness or introduces strain. This kind of movement does not require validation. It requires room.</p>
 <p>On Thursday evening, the two of you ring up your brother. The telephone is lying in the middle of his table, and the whole family is sitting round it. This is the real one. You have prepared well.</p>
 <p>“About September,” you begin.</p>
@@ -1261,7 +1265,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>For a while, neither of you says anything else. There is one sandwich left, and you share it.</p>
 <p>Behind the pine, very slowly, the church moves on.</p></article>
 
-<article class="s ch" id="chapter-39" aria-labelledby="c39" data-n="39" data-w="518" data-t="With the Flat of Your Hand"><header><p class="cn">Chapter 39</p><h3 id="c39">With the Flat of Your Hand</h3></header>
+<article class="s ch" id="chapter-39" aria-labelledby="c39" data-n="39" data-w="519" data-t="With the Flat of Your Hand"><header><p class="cn">Chapter 39</p><h3 id="c39">With the Flat of Your Hand</h3></header>
 <p>In October, the carpenter builds a table. It is going to stand in the dining room, and at Christmas your brother’s whole family is supposed to fit round it. You are allowed to help with the sanding. On the evening of the second day, you step back and look along the top. It is perfect.</p>
 <p>“Finished,” you say.</p>
 <p>The carpenter takes your hand, puts it down flat on the wood, and moves it a little to the left.</p>
@@ -1272,17 +1276,17 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>Many people expect direction to be precise before they trust it. But precision usually comes later, shaped by experience rather than thought. On the plan, the table had been flawless. Then it was standing there on its six legs, you all sat down to try it out, and it turned out that people have knees. The carpenter moved two of the legs a little and did not seem to be offended.</p>
 <p>Early movement often reveals small adjustments. A slight change in angle. A boundary that becomes visible only once approached. A preference that could not be known in advance.</p>
 <figure><img src="img/carpenter.webp" alt="Pencil drawing of a carpenter in a flat cap and an apron, sanding a table." width="860" height="722" loading="lazy" decoding="async" style="--w:49;--r:1.191"></figure>
-<p>Early movement rarely reveals a destination. It reveals adjustment. Small corrections emerge through use, not anticipation. In August, breakfast was planned for seven, and the guests came at nine. Now it is at half past eight, and everybody believes that this was the idea. Direction sharpens by being tested, not by being imagined perfectly in advance.</p>
+<p>What it rarely reveals is a destination. Small corrections emerge through use, not anticipation. In August, breakfast was planned for seven, and the guests came at nine. Now it is at half past eight, and everybody believes that this was the idea. Direction sharpens by being tested, not by being imagined perfectly in advance.</p>
 <h4>Not Yet Varnished</h4>
 <p>“And when do we varnish it?” you ask.</p>
 <p>“When your hand stops finding anything,” says the carpenter. “If you varnish it now, you will keep every splinter for thirty years.”</p>
-<p>The desire to lock direction too early often comes from fear. Fear that without definition, movement will dissolve. But direction does not require fixation to remain intact. It requires attention. Attention notices when something becomes heavier than expected. When friction increases without explanation. When what once felt coherent begins to strain. These signals are not warnings. They are information.</p>
+<p>The desire to lock direction too early often comes from fear. Fear that without definition, movement will dissolve. But direction does not have to be fixed in order to hold. It requires attention. Attention notices when something becomes heavier than expected. When friction increases without explanation. When what once felt coherent begins to strain. These signals are not warnings. They are information.</p>
 <p>Letting direction refine itself means responding to this information without self-criticism. Without assuming a mistake was made. Without needing to reinterpret the past. A rough patch is not a reproach. You are not changing your mind. You are updating your orientation. This distinction matters. It preserves trust. When direction is allowed to evolve, movement remains light. It does not demand defence. It stays close to present conditions. Refinement does not interrupt momentum. It sustains it.</p>
 <p>On the third day, you go over the whole table once more, slowly, from one end to the other, with your eyes shut. Near the window, you stop.</p>
 <p>The carpenter puts his hand next to yours. Then he passes you the sandpaper.</p>
 <p>“Now you can see it,” he says.</p></article>
 
-<article class="s ch" id="chapter-40" aria-labelledby="c40" data-n="40" data-w="540" data-t="Nobody Begins in Ink"><header><p class="cn">Chapter 40</p><h3 id="c40">Nobody Begins in Ink</h3></header>
+<article class="s ch" id="chapter-40" aria-labelledby="c40" data-n="40" data-w="543" data-t="Nobody Begins in Ink"><header><p class="cn">Chapter 40</p><h3 id="c40">Nobody Begins in Ink</h3></header>
 <p>In November, your friend puts a sheet of squared paper on the desk. The rooms under the roof are going to be converted, and she wants to know how. Where does the bed go? Where does the kitchen go? You take out your pen and look at the empty sheet. You look at it for twenty minutes. The first line has to be right, because all the others will depend on it.</p>
 <p>Your friend takes the pen out of your hand and gives you a pencil.</p>
 <p>“Nobody begins in ink,” she says.</p>
@@ -1291,18 +1295,18 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>With the pencil, it goes quickly. An hour later, you have drawn seven flats. In the second, you can only reach the bath through the wardrobe. In the fourth, you could cook with a view of the sea, but never open the window. In the sixth, you have forgotten the door. You rub it out, you blow the crumbs off the desk, and you go on.</p>
 <p>When a step can be adjusted or undone, the system relaxes. Judgment widens. Attention becomes available again. Movement feels exploratory rather than decisive.</p>
 <figure><img src="img/desk.webp" alt="Pencil drawing of a person at a desk, chin in hand, drawing a floor plan with a pencil." width="860" height="660" loading="lazy" decoding="async" style="--w:51;--r:1.303"></figure>
-<p>Systems that allow correction encourage participation. When a step can be undone, curiosity can replace guarding. Those that demand permanence too early tend to stall it. That is how empty sheets of paper come about.</p>
+<p>When a step can be undone, curiosity can replace guarding. Systems that allow correction encourage participation. Those that demand permanence too early tend to stall it. That is how empty sheets of paper come about.</p>
 <h4>A Real Line</h4>
 <p>Reversibility does not weaken commitment. It supports it. A line in pencil is a real line. You can measure it, and you can build by it. It just does not hold it against you when you have a better idea. The tick in the column for August was in pencil too, and here you are.</p>
 <p>So this does not mean avoiding commitment. It means choosing forms of movement that allow learning without entrapment. Many meaningful changes begin this way. They start as trials rather than declarations. As engagement without promise. As participation that can be revised.</p>
 <p>When movement is framed as permanent, it demands certainty. When it is framed as reversible, it invites curiosity, and curiosity restores capacity. This is why movement often resumes once pressure lifts. The body senses that it will not be forced to endure a mistake. That it can respond if conditions change.</p>
-<p>Reversibility is not indecision. It is structural humility. It acknowledges that not everything can be known in advance. That adjustment is not failure. That responsiveness is a strength. When it is present, movement does not need to be perfect. It only needs to be informative. And information, once gathered, quietly reshapes what comes next. Without the wardrobe in the second plan, you would never have thought of the eighth.</p>
+<p>Reversibility is not indecision. It is humility, built into the plan. It acknowledges that not everything can be known in advance. That adjustment is not failure. That responsiveness is a strength. When it is present, movement does not need to be perfect. It only needs to be informative. And information, once gathered, quietly reshapes what comes next. Without the wardrobe in the second plan, you would never have thought of the eighth.</p>
 <p>The eighth is good. There is a bed under the slope, a table by the window, and a door. You turn the sheet round and look at it from all sides.</p>
 <p>“And now in ink?” you ask.</p>
 <p>Your friend pins it to the wall as it is.</p>
 <p>“The carpenter is coming tomorrow,” she says. “He can read pencil.”</p></article>
 
-<article class="s ch" id="chapter-41" aria-labelledby="c41" data-n="41" data-w="512" data-t="Nothing Up There"><header><p class="cn">Chapter 41</p><h3 id="c41">Nothing Up There</h3></header>
+<article class="s ch" id="chapter-41" aria-labelledby="c41" data-n="41" data-w="513" data-t="Nothing Up There"><header><p class="cn">Chapter 41</p><h3 id="c41">Nothing Up There</h3></header>
 <p>On the last Sunday in November, the guests leave. Only the man with the pipe is staying, one more week. On Monday morning at six, you are standing in the kitchen with a list. On Tuesday, the list has a second page. On Wednesday, your friend takes it out of your hand, gives you a flask of tea instead, and points to the hill behind the town.</p>
 <p>It takes the two of you an hour and a half. At the top there is a heap of stones, a good deal of wind, and nothing else.</p>
 <p>“And now?” you ask, because you are used to something coming next.</p>
@@ -1311,7 +1315,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>You had already stopped twice on the way up, because you were out of breath. That is the kind of stopping that protects you. This one is different. You have your breath back, your legs are warm, and nobody is keeping you here. It is not protective withdrawal. It is integration.</p>
 <p>Nothing is being avoided. Something is being absorbed.</p>
 <figure><img src="img/hiker.webp" alt="Pencil drawing of a walker with a rucksack, seen from behind, standing on a rocky hilltop and looking out over a bay and hills." width="860" height="599" loading="lazy" decoding="async" style="--w:56;--r:1.436"></figure>
-<p>It is not driven by overload or uncertainty. It is informed by attunement. A sense that enough information has been gathered. That further movement would not clarify, but blur. Knowing when to pause requires no analysis. It is felt as a soft resistance. A quiet signal that continuing would add noise rather than insight. This is not regression. It is calibration.</p>
+<p>It is not driven by overload or uncertainty. It comes from paying close attention. A sense that enough information has been gathered. That further movement would not clarify, but blur. Knowing when to pause requires no analysis. It is felt as a soft resistance. A quiet signal that continuing would add noise rather than insight. This is not regression. It is calibration.</p>
 <h4>After Ten Minutes</h4>
 <p>At first, you only see a view. After ten minutes, you see the harbour, and the captain behind his fence. You see the road with its one traffic light. You see the path by which you came up, with all its bends. One of them had annoyed you, because it led away from the top. From up here, you can see the ravine that it goes round.</p>
 <p>Pausing does not undo what has been learned. It allows what has already shifted to settle. It gives the system time to integrate change without immediately seeking the next adjustment. There is no need to interpret this as loss of momentum. Nobody loses height by standing still.</p>
@@ -1320,13 +1324,13 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>You pour the tea. Neither of you says that you really ought to be getting back. The wind turns, a ship crosses the bay from one side to the other, and nothing comes next.</p>
 <p>Then you are hungry, and you go down.</p></article>
 
-<article class="s ch" id="chapter-42" aria-labelledby="c42" data-n="42" data-w="508" data-t="The Man from Room Six"><header><p class="cn">Chapter 42</p><h3 id="c42">The Man from Room Six</h3></header>
+<article class="s ch" id="chapter-42" aria-labelledby="c42" data-n="42" data-w="512" data-t="The Man from Room Six"><header><p class="cn">Chapter 42</p><h3 id="c42">The Man from Room Six</h3></header>
 <p>In December, a man takes room six for three weeks. His suitcase rattles. He is an escape artist, and on New Year’s Eve he is going to perform in the harbour, next to the captain. Until then he has to practise. He asks very politely whether you have a moment to chain him up.</p>
 <p>You do your best. You use his chains, and then the one from the shed, and the padlock from the van. “A little tighter, if you like,” he says. Then he tells you about his daughter, who is learning the trumpet, and while he is talking, one chain after the other drops to the floor.</p>
 <p>“How is that done?” you ask.</p>
 <p>“I never know beforehand,” he says. “People bring all sorts of things. I only know that so far, I have always found something.”</p>
 <p>Trust rarely arrives with clarity. It forms gradually, often unnoticed, through repeated experiences of responsiveness. You move. You observe. You adjust. Over time, the need to monitor decreases. This is how trust grows. Not through certainty, but through familiarity with your ability to respond.</p>
-<p>Through learning that misalignment can be corrected without cost. That pressure does not need to accumulate before action is allowed.</p>
+<p>Through learning that a wrong step can be put right without much cost. That pressure does not need to accumulate before action is allowed.</p>
 <figure><img src="img/chains.webp" alt="Pencil drawing of a man seen from behind, with open arms. Two broken chains are lying on the floor beside him." width="860" height="677" loading="lazy" decoding="async" style="--w:53;--r:1.270"></figure>
 <h4>What Is Missing</h4>
 <p>In the beginning, he says, he checked everything. He counted the links, he tested the lock, and he lay awake the night before. He cannot say when he stopped. One evening he noticed that he had forgotten to worry, and for a moment, this worried him very much.</p>
@@ -1377,7 +1381,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>The man with the pipe nods, and looks out into the fog for a while.</p>
 <p>“That is why,” he says.</p></article>
 
-<article class="s ch" id="chapter-45" aria-labelledby="c45" data-n="45" data-w="423" data-t="Click"><header><p class="cn">Chapter 45</p><h3 id="c45">Click</h3></header>
+<article class="s ch" id="chapter-45" aria-labelledby="c45" data-n="45" data-w="424" data-t="Click"><header><p class="cn">Chapter 45</p><h3 id="c45">Click</h3></header>
 <p>In April, a parcel arrives from the retired engineer, the one with the three napkins. In it there is a small frame with five steel balls, hanging side by side on threads. Your friend puts it on the counter in the reception, next to the bell.</p>
 <p>You lift the ball on the left and let it go. Click. The ball on the right swings up and comes back, and click, the one on the left swings up again. The three in the middle do not move at all. Everything passes through them.</p>
 <p>Momentum does not need to be maintained. Once movement has become natural, it no longer requires reinforcement. It does not need encouragement or monitoring. It simply responds to what is present. On the first day, the person beside you tried to help it along with one finger. After that, all five were swinging in five directions, and it took some time until they had calmed down.</p>
@@ -1392,12 +1396,12 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>“Was that you?” you ask your friend.</p>
 <p>“No,” she says. “I thought it was you.”</p>
 <p>All three of you look at the cat.</p>
-<p>There is nothing to hold onto. Nothing to apply. Nothing to preserve. What continues does so because it can. Movement will return when it belongs.</p>
+<p>There is nothing to hold onto. Nothing to apply. Nothing to preserve. What continues does so because it can. Movement will return when it is time.</p>
 <p class="alone">That is enough.</p></article>
 
 <section class="s part" id="part-4" aria-labelledby="p4" data-t="Nothing Left to Fix"><figure><img src="img/motif4.webp" alt="A single pencil line that runs out to the right." width="860" height="17" loading="lazy" decoding="async" style="--w:51;--r:50.588"></figure><p class="pw">Part Four</p><h2 id="p4">Nothing Left to Fix</h2><p class="ps">Living Well Once the Pressure Is Gone</p></section>
 
-<article class="s ch" id="chapter-46" aria-labelledby="c46" data-n="46" data-w="672" data-t="Hands on Hips"><header><p class="cn">Chapter 46</p><h3 id="c46">Hands on Hips</h3></header>
+<article class="s ch" id="chapter-46" aria-labelledby="c46" data-n="46" data-w="687" data-t="Hands on Hips"><header><p class="cn">Chapter 46</p><h3 id="c46">Hands on Hips</h3></header>
 <p>Behind the hotel there is a field, and at the edge of the field, every evening at seven, there stands a man with a hat. He puts his hands on his hips and looks. After ten minutes, he goes home.</p>
 <p>You watch this for a week in May. Then you go over and ask him what he is checking.</p>
 <p>“Nothing,” he says. “I am looking.”</p>
@@ -1408,22 +1412,22 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <h4>A Helping Hand</h4>
 <p>This state can feel unfamiliar. Many people are accustomed to responding. To scanning for what needs attention. To locating the next adjustment before it becomes a problem. When that pattern softens, the absence can feel noticeable, even slightly disorienting. They continue searching for a task out of habit. They wait for a familiar signal that says, <em>now.</em> When it does not arrive, they may assume something is wrong. That they should be doing more, feeling more, wanting more.</p>
 <p>An old Chinese story tells of a farmer whose seedlings were growing too slowly for him. So he went along the rows and pulled each of them up a little. In the evening he came home, tired and content, and told his family that he had been helping the plants to grow. His son ran out to the field to look. They had all withered.</p>
-<p>But nothing is wrong. In earlier phases of life, attention was often organized around urgency. Even rest was purposeful. Even waiting was active. What has disappeared is only the pressure. The absence of demand is not emptiness. It is space that no longer needs to be filled. This does not mean life has become static. Things still move. Conversations happen. Days pass. Choices arise and resolve themselves without drama. But the sense of being addressed by life, of having to answer it continuously, has faded.</p>
+<p>There had been nothing wrong with the seedlings, and there is nothing wrong here either. In earlier phases of life, attention was often organized around urgency. Even rest was purposeful. Even waiting was active. What has disappeared is only the pressure. The absence of demand is not emptiness. It is space that no longer needs to be filled. This does not mean life has become static. Things still move. Conversations happen. Days pass. Choices arise and resolve themselves without drama. But the sense of being addressed by life, of having to answer it continuously, has faded.</p>
 <h4>What Is Left Is Quiet</h4>
 <p>When life is no longer experienced as a series of problems to be solved, nothing else takes the place of that structure. It is simply gone. This can feel exposed at first. There is no next step to anticipate. No improvement to pursue. No mistake to prevent. This does not produce clarity. It produces quiet.</p>
 <p>Quiet is often misunderstood. It is associated with waiting, withdrawal, or restraint. But this quiet is not a pause. It is what remains when effort is no longer required to keep things moving.</p>
 <p>You may find that meaning does not announce itself here. There are no insights arriving to explain what this state signifies. Nothing is asking to be interpreted.</p>
 <figure><img src="img/field.webp" alt="Pencil drawing of a man in a hat, seen from behind, with his hands on his hips, looking out over a field of young plants." width="860" height="437" loading="lazy" decoding="async" style="--w:67;--r:1.968"></figure>
 <p>This can feel anticlimactic. Many narratives suggest that the end of effort should feel like resolution. Instead, it often feels ordinary. This ordinariness is the point. When nothing is asking anything of you, experience does not need to justify itself. You are not required to orient, decide, or advance. You are simply present as things happen. This presence is not cultivated. It is not maintained. It exists because there is no longer pressure pulling you elsewhere.</p>
-<p>If you notice yourself waiting for something to begin, it may be because you are used to living inside transition. Here, nothing needs to change. There is no need to protect this state or deepen it. It will shift when it needs to. Or it will remain. Either way, nothing is being asked of you.</p>
+<p>If you notice yourself waiting for something to begin, it may be because you are used to always being on the way to something. Here, nothing needs to change. There is no need to protect this state or deepen it. It will shift when it needs to. Or it will remain. Either way, nothing is being asked of you.</p>
 <p>The next evening at seven, there are two of you at the edge of the field. You have put your hands on your hips as well. For ten minutes, you look at the field.</p>
 <p>The field does not look back.</p></article>
 
-<article class="s ch" id="chapter-47" aria-labelledby="c47" data-n="47" data-w="580" data-t="The Window in Room Seven"><header><p class="cn">Chapter 47</p><h3 id="c47">The Window in Room Seven</h3></header>
+<article class="s ch" id="chapter-47" aria-labelledby="c47" data-n="47" data-w="581" data-t="The Window in Room Seven"><header><p class="cn">Chapter 47</p><h3 id="c47">The Window in Room Seven</h3></header>
 <p>In June, a guest comes to the counter. “The window in room seven sticks,” she says.</p>
 <p>A few years ago, that would have been enough. The window sticks, so the frame is rotten. The frame is rotten, so the house is falling to pieces. The house is falling to pieces, so what on earth were you thinking? By midnight you would have been lying awake with an entire hotel on your chest.</p>
 <p>Now you hear the sentence, and it says what it says. The window in room seven sticks.</p>
-<p>There is a subtle shift that can occur when life is no longer approached as something to be solved. Nothing dramatic changes. Circumstances remain mixed. Some things work. Some things remain unclear. But the internal posture towards experience softens. Events are no longer immediately evaluated for what they require from you.</p>
+<p>There is a subtle shift that can occur when life is no longer approached as something to be solved. Nothing dramatic changes. Circumstances remain mixed. Some things work. Some things remain unclear. But you meet all of it more gently. Events are no longer immediately evaluated for what they require from you.</p>
 <h4>Looking for the Catch</h4>
 <p>This does not feel like relief at first. Often, it feels like the absence of a familiar orientation. For a long time, life may have been organized around identifying what needed attention. What needed correction. What needed explanation. That habit does not disappear quickly, even when pressure subsides. So the mind continues to scan. It looks for friction. It anticipates a problem that has not yet announced itself. When none appears, there can be a quiet sense of unease, as though something has been overlooked. In the evening, you walk through the house and look for the catch. But nothing has been missed.</p>
 <h4>A Piece of Soap</h4>
@@ -1439,7 +1443,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>You lean out next to her, and the two of you listen for a while.</p>
 <p>“No,” you say.</p></article>
 
-<article class="s ch" id="chapter-48" aria-labelledby="c48" data-n="48" data-w="538" data-t="Eleven Seconds a Day"><header><p class="cn">Chapter 48</p><h3 id="c48">Eleven Seconds a Day</h3></header>
+<article class="s ch" id="chapter-48" aria-labelledby="c48" data-n="48" data-w="547" data-t="Eleven Seconds a Day"><header><p class="cn">Chapter 48</p><h3 id="c48">Eleven Seconds a Day</h3></header>
 <p>The clock in the reception is older than the hotel. Soon after you arrived, you took it upon yourself to look after it. Every morning you opened the case, compared the time with your telephone, and moved the hands a little, sometimes forward, sometimes back. The more carefully you did this, the worse it went. In July, it stops.</p>
 <p>The watchmaker from the harbour opens the case and looks into it for a long time.</p>
 <p>“Who has been looking after this?” he asks.</p>
@@ -1452,7 +1456,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>But often, nothing has. Things continue as they did before, without requiring oversight.</p>
 <figure><img src="img/gears.webp" alt="Pencil drawing of the open movement of a clock, with cogwheels, bridges, and screws." width="783" height="738" loading="lazy" decoding="async" style="--w:34;--r:1.061"></figure>
 <h4>Not Perfectly, but Adequately</h4>
-<p>This is not carelessness. It is a shift in trust. The system that once needed constant input has learned enough to function without supervision. Not perfectly. But adequately. Checking less does not mean disengaging. You still respond when something genuinely requires attention. On Sundays, you wind the clock. But the background scanning fades. It no longer runs by default.</p>
+<p>This is not carelessness. It is a shift in trust. The system that once needed constant input has learned enough to function without supervision. Not perfectly. But adequately. Checking less does not mean disengaging. You still respond when something genuinely requires attention. On Sundays, you wind the clock, through the little hole that is meant for it. But the background scanning fades. It no longer runs by default.</p>
 <h4>No Need to Keep Watch</h4>
 <p>This can feel unsettling at first. Monitoring once provided orientation. Without it, there may be moments where you are not sure what to do with your attention. Nothing needs to replace it. The absence of checking does not create a void. It creates availability. Attention becomes free to rest where it naturally settles, rather than where it is directed by concern.</p>
 <p>You are not missing signals. You are noticing fewer false alarms. Over time, this quieter mode becomes familiar. Checking becomes optional rather than automatic. You trust that you will notice what matters when it matters. Until then, there is no need to keep watch.</p>
@@ -1497,7 +1501,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>He sees you coming. For a moment, he does not know what to say.</p>
 <p>Then he puts it up again.</p></article>
 
-<article class="s ch" id="chapter-51" aria-labelledby="c51" data-n="51" data-w="512" data-t="Nobody Is Holding It"><header><p class="cn">Chapter 51</p><h3 id="c51">Nobody Is Holding It</h3></header>
+<article class="s ch" id="chapter-51" aria-labelledby="c51" data-n="51" data-w="511" data-t="Nobody Is Holding It"><header><p class="cn">Chapter 51</p><h3 id="c51">Nobody Is Holding It</h3></header>
 <p>After the first storm in November, there is a tower at the edge of the water. It consists of seven stones, one on top of the other, and nobody in the hotel knows who built it. You pass it every morning, and every morning you expect to find it lying there. It has no mortar and no wire. On some days, a gull is sitting on top.</p>
 <p>Trust is often imagined as a feeling. A sense of certainty. A steady belief that things will work out. But the trust that appears here does not arrive that way. It is not confident. It does not reassure. It does not announce itself as readiness or strength. In fact, it can feel indistinct, almost absent. The stones do not look confident either. They look like stones.</p>
 <h4>Not Clenched</h4>
@@ -1507,9 +1511,9 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>One morning, the tower seems to be leaning a little. You put out your hand to steady it, and at the last moment you take it back again. There is no wind. Your hand is the only thing on this beach that could knock it over.</p>
 <p>Trust, in this form, does not motivate action or stillness. It does not encourage you to stay or move. It simply removes the need to manage either. You do not feel guided. You do not feel certain. You simply respond when response is required, and rest when it is not.</p>
 <p>This is not a state to hold onto. It does not stabilize itself through effort. It exists because nothing is pushing against it. If pressure returns, trust will adjust. If uncertainty arises, attention will respond.</p>
-<p>There is no commitment to maintain a posture.</p>
+<p>There is no pose that you have to hold.</p>
 <figure><img src="img/stones.webp" alt="Pencil drawing of a tower of smooth stones at the edge of calm water." width="765" height="741" loading="lazy" decoding="async" style="--w:33;--r:1.032"></figure>
-<p>In December, the next storm comes. In the morning, the tower is gone. The stones are lying about on the beach, and none of them is any the worse for it. Trust does not need reinforcement. It remains present only as long as it is unchallenged, and that is enough.</p>
+<p>In December, the next storm comes. In the morning, the tower is gone. The stones are lying about on the beach, and none of them is any the worse for it. Trust does not have to survive every storm. It is enough that it can be built again.</p>
 <p>The person beside you picks up a large flat stone, looks at it from both sides, and puts it down where the first one was. You look for the second. It takes you half the morning.</p>
 <p>Then you take your hands away, first the one and then the other.</p>
 <p>Nobody is holding it.</p></article>
@@ -1529,7 +1533,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <figure><img src="img/skier.webp" alt="Pencil drawing of a skier going downhill, with mountains in the background." width="860" height="510" loading="lazy" decoding="async" style="--w:51;--r:1.686"></figure>
 <p>This does not mean effort disappears entirely. It means effort is no longer the default condition for continuity. You apply it when needed, then release it. A little weight on the left ski, a little weight on the right. The rest is downhill.</p>
 <h4>Nothing Collapses</h4>
-<p>This can feel unfamiliar. There may be moments when you expect something to slow down or stop once you step back. When it does not, there can be a brief sense of disbelief. Nothing collapses. This does not create relief. It creates normalcy. It does not feel like achievement. It feels like the background functioning of things that no longer need supervision.</p>
+<p>This can feel unfamiliar. There may be moments when you expect something to slow down or stop once you step back. When it does not, there can be a brief sense of disbelief. Nothing collapses. This does not create relief. It creates normality. It does not feel like achievement. It feels like the background functioning of things that no longer need supervision.</p>
 <p>You are not sustaining your life. You are participating in it. Participation here is not active engagement. It is availability. You are present for what happens without managing the conditions that allow it to happen.</p>
 <p>This allows movement to find its own pace. Sometimes it slows. Sometimes it accelerates. But these changes are not experienced as success or failure. They are simply shifts in rhythm. You are not required to correct them. Life does not need to be pushed forward. It moves when it is ready to move.</p>
 <p>On Friday evening, it occurs to you that you have not called since Tuesday. It takes a while until somebody picks up. You can hear plates, voices, and the bell.</p>
@@ -1557,14 +1561,14 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>You make a little more room for him and open the rucksack.</p>
 <p>“Would you like a roll?”</p></article>
 
-<article class="s ch" id="chapter-54" aria-labelledby="c54" data-n="54" data-w="420" data-t="And Then Life Continues"><header><p class="cn">Chapter 54</p><h3 id="c54">And Then Life Continues</h3></header>
+<article class="s ch" id="chapter-54" aria-labelledby="c54" data-n="54" data-w="428" data-t="And Then Life Continues"><header><p class="cn">Chapter 54</p><h3 id="c54">And Then Life Continues</h3></header>
 <p>It is a quarter past seven, and you are walking home along the harbour wall with a heavy shopping bag in each hand. Above the wall, a gull is standing in the air. It has the wind against it, and it hardly moves its wings. You put down the bags to have a better look.</p>
-<p>There is no final adjustment. The gull corrects itself all the time, by a feather here and a feather there, and it will never be finished with that. Nothing resolves into clarity. Nothing settles into permanence. The conditions described here are not states to reach or maintain. They are moments when life no longer requires positioning.</p>
+<p>There is no final adjustment. The gull corrects itself all the time, by a feather here and a feather there, and it will never be finished with that. Nothing resolves into clarity. Nothing settles into permanence. The conditions described here are not states to reach or maintain. They are moments when life no longer asks you to take up a position.</p>
 <p>You may notice this without naming it. A sense that things are carrying themselves. That attention no longer needs to hover. That movement happens without instruction.</p>
 <p>This does not feel conclusive. Life does not arrive at an answer. It does not confirm that you are finished or complete. It does not signal that nothing will ever be difficult again.</p>
 <figure><img src="img/bird.webp" alt="Pencil drawing of a white bird with its wings spread, gliding above mountains and clouds." width="860" height="340" loading="lazy" decoding="async" style="--w:65;--r:2.529"></figure>
 <p>It simply continues. The absence of pressure does not create a new identity. You do not become someone who lives without effort or urgency. Those qualities come and go as conditions change. Last week the boiler broke down, the man with the pipe had a cold, and for two days you did nothing but run up and down the stairs. Then it was Thursday again, and your brother told the story about the boat, which has become much shorter since there are pictures.</p>
-<p>What remains is responsiveness without anticipation. You meet what appears. You rest when nothing does. You move when movement belongs. None of this requires explanation.</p>
+<p>What remains is responsiveness without anticipation. You meet what appears. You rest when nothing does. You move when it is time to move. None of this requires explanation.</p>
 <p>The need to understand what this means fades. Not because meaning has been found, but because it is no longer necessary to locate it. There is nothing to apply here. No insight to hold onto. No posture to sustain. Life does not need to be carried forward by intention. It carries itself, unevenly, imperfectly, and sufficiently.</p>
 <p>The gull tilts to one side, and then it is a long way off, above the bay, above the hills on the other shore. You pick up the bags. The door of the hotel is open.</p>
 <p>From the kitchen, someone you love asks what you would like for dinner. There are two possible answers, and you still like them both.</p>
@@ -1580,8 +1584,9 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>The farmer who helped his seedlings to grow (<a href="#chapter-46">chapter 46</a>) is described by the Chinese philosopher Mencius, in the first half of his second book.</p></section>
 
 <section class="s notes" id="about" aria-labelledby="ab" data-t="About This Book"><header><h2 id="ab">About This Book</h2></header><p>This book used to be four small ones. The first was about noise, the second about decisions, the third about getting going again, and the fourth about what is left when nothing needs fixing.</p>
-<p>Side by side, they turned out to be telling the same story. Somebody comes home with heavy bags, puts one of them down, then another, and in the end has a hand free. So the four of them moved in together. On the way they picked up a brother with a drill, a cat, and a hotel by the sea.</p>
-<p>The chapters are short on purpose. Even with full hands, there is room for three minutes.</p></section>
+<p>Side by side, they turned out to be telling the same story. Somebody comes home with heavy bags, puts one of them down, then another, and in the end has a hand free. So the four of them moved in together. On the way they picked up a brother with a drill, a cat, and a hotel by the sea. All of them are invented. Any resemblance to your own kitchen is a coincidence.</p>
+<p>The chapters are short on purpose. Even with full hands, there is room for three minutes.</p>
+<p>These pages are company, not medical advice. If something weighs too much, please talk to a doctor or to somebody you trust.</p></section>
 </main>
    </div>
    <div class="run l" id="run-l" aria-hidden="true"></div><div class="run r" id="run-r" aria-hidden="true"></div><div class="no l" id="no-l" aria-hidden="true"></div><div class="no r" id="no-r" aria-hidden="true"></div>
@@ -1724,8 +1729,8 @@ addEventListener('pagehide',save);document.addEventListener('visibilitychange',(
 const jump=p=>{page=p;view.scrollTo({left:p*G.pw,top:0,behavior:'instant'});tell()};
 const land=w=>{anchor=null;if(scroll){const s=byId(w.s)||byId('part-1'),e=s.kids[Math.min(w.b||0,s.kids.length-1)];view.scrollTo({top:w.b?e.getBoundingClientRect().top-view.getBoundingClientRect().top+view.scrollTop-72:s.el.offsetTop,behavior:'instant'});lastTop=view.scrollTop;tell();return}
   let p=pageOf(w);if(spread)p-=p%2;jump(p)};
-/* The line at the top names the chapter you are in: its number on the left page, its title on the right one. The page on which a chapter begins has none. */
-const headOf=p=>{const s=secAt(p);return p>=total||p<=s.at||s.one?'':p%2||!s.n?s.t:`Chapter ${s.n}`};
+/* The line at the top names the chapter you are in: its number on the left page, its title on the right one. The page on which a chapter begins has none, and neither has the letter at the front. */
+const headOf=p=>{const s=secAt(p);return p>=total||p<=s.at||s.one||s.id==='welcome'?'':p%2||!s.n?s.t:`Chapter ${s.n}`};
 const numOf=p=>p>0&&p<total&&!secAt(p).one?String(p):'';
 const face=(p,side)=>{const f=el('div','f '+side);if(p>=0&&p<total){const s=secAt(p),c=s.el.cloneNode(true);c.removeAttribute('id');for(const e of $$('[id]',c))e.removeAttribute('id');for(const e of $$('img',c)){e.loading='eager';e.decoding='sync'}c.style.left=(s.at-p)*G.pw+'px';f.append(c,el('div','run',headOf(p)),el('div','no',numOf(p)))}return f};
 let leaf=null;
@@ -1762,7 +1767,7 @@ function tell(){
       const thick=clamp(G.pw*.022,4,13);$('#edge-l').style.width=(page?2+thick*x:0).toFixed(1)+'px';$('#edge-r').style.width=(page+2>=total?0:2+thick*(1-x)).toFixed(1)+'px'}}
   mark(x);
   const last=page+(spread?1:0),left=s.at+s.c-1-last,name=s.n?`Chapter ${s.n}, ${s.t}`:after(s)?s.t:s.part>=0?`${$('.pw',s.el).textContent}, ${s.t}`:'';
-  $('#where').textContent=name;$('#bar-now').textContent=s.t||BOOK;
+  $('#where').textContent=name;$('#bar-now').textContent=s.id==='welcome'?'':s.t||BOOK;
   $('#left').textContent=scroll?(s.n?`Chapter ${s.n} of 54`:name):page<=1&&!mem.turned?(swipe?'Swipe to turn the page':'Turn the page with the arrows'):!s.n?'':left<=0?'Last page of this chapter':left===1?'One page left in this chapter':`${left} pages left in this chapter`;
   range.setAttribute('aria-valuetext',(scroll?'':`Page ${Math.max(1,page)} of ${total-1}, `)+name);
   $('#prev').setAttribute('aria-label',!scroll&&page<=0?'Back to the cover':'Previous page');$('#next').setAttribute('aria-label',!scroll&&last>=total-1?'Close the book':'Next page');
