@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preload" as="font" type="font/woff2" href="fonts/ebgaramond.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="fonts/literata.woff2" crossorigin>
-<script>document.documentElement.classList.add('js');try{var m=JSON.parse(localStorage.getItem('its-the-noise'))||{};document.documentElement.dataset.theme=m.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'night':'day')}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var m=JSON.parse(localStorage.getItem('its-the-noise'))||{};document.documentElement.dataset.theme=m.theme||'day'}catch(e){}</script>
 <style>
 /* It’s Just Noise: reading page.
    Colours: fog around the book, the book's own paper, graphite like the drawings, lavender for "you are here". */
@@ -1835,7 +1835,7 @@ const panel=()=>{const i=mem.size??2;$('#sz').textContent=Math.round(SIZE[i]*100
 const change=o=>{const w=spot();keep(o);fit(w);panel()};
 $('#sm').addEventListener('click',()=>change({size:clamp((mem.size??2)-1,0,6)}));$('#lg').addEventListener('click',()=>change({size:clamp((mem.size??2)+1,0,6)}));
 show.addEventListener('change',e=>{const {name,value}=e.target;if(name==='theme'){root.dataset.theme=value;keep({theme:value});theme()}else if(name==='lead')change({lead:+value});else if(name==='layout')change({layout:value})});
-matchMedia('(prefers-color-scheme:dark)').addEventListener('change',e=>{if(!mem.theme){root.dataset.theme=e.matches?'night':'day';theme()}});
+/* Day is always the beginning, also on devices in dark mode. Only the reader's own choice changes it, and it is kept. */
 
 /* ---------- start ---------- */
 let rs=0,size='';const now=()=>reader.clientWidth+'x'+reader.clientHeight;
