@@ -8,6 +8,7 @@
 <meta name="author" content="E. Hostettler">
 <meta name="theme-color" content="#d9dfdf">
 <link rel="canonical" href="https://unlockdederic.github.io/its-just-noise/">
+<link rel="alternate" hreflang="en" href="https://unlockdederic.github.io/its-just-noise/"><link rel="alternate" hreflang="de" href="https://unlockdederic.github.io/its-just-noise/de/"><link rel="alternate" hreflang="x-default" href="https://unlockdederic.github.io/its-just-noise/">
 <meta property="og:type" content="book">
 <meta property="og:title" content="It’s Just Noise">
 <meta property="og:description" content="A quiet book about loud times, in 54 short chapters with pencil drawings. Read it here in the browser.">
@@ -91,6 +92,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 /* ---------- first page: the book on the table ---------- */
 .home{isolation:isolate;min-height:100vh;min-height:100svh;background:radial-gradient(120% 90% at 30% 20%,var(--fog),var(--fog2));position:relative;overflow:hidden;padding:0 max(24px,env(safe-area-inset-left)) 0 max(24px,env(safe-area-inset-right))}
+.tongue{position:absolute;z-index:3;top:max(10px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));padding:10px;font-size:16px;line-height:24px;text-underline-offset:.22em;text-decoration-thickness:1px}
 .hero{max-width:1080px;margin:0 auto;min-height:min(78svh,760px);padding:clamp(36px,7vh,84px) 0 clamp(40px,7vh,80px);display:grid;grid-template-columns:minmax(260px,372px) 1fr;gap:clamp(40px,7vw,104px);align-items:center}
 .vol{position:relative;aspect-ratio:1748/2480;perspective:1900px;transform-origin:0 50%;z-index:2;container-type:inline-size}
 .vol .under,.vol .lid{position:absolute;inset:0;border-radius:2px 5px 5px 2px}
@@ -168,6 +170,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .js .pages .s header{padding-top:calc(var(--ph)*.055)}
 .js .pages .s.back header{padding-top:calc(var(--ph)*.012);margin-bottom:1.35em}
 .js .pages.just .s p:not(.lines,.q,.alone,.ps,.pw,.cn,.hello,.sig){text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 3}
+html[lang=de-CH].js .pages.just .s p{hyphenate-limit-chars:5 2 3} /* German divides after two letters: be-schliesst */
 .js .pages.just :is(.notes,.log) p{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}
 .js .pages .no{position:absolute;bottom:calc(var(--mb)*.38);width:var(--pw);text-align:center;font-size:14.5px;line-height:1;color:var(--soft);font-variant-numeric:tabular-nums;pointer-events:none}
 .js .pages .run{position:absolute;top:calc(var(--mt)*.42);width:var(--pw);padding:0 var(--mx);text-align:center;font:italic 400 15.5px/1.2 var(--title);color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
@@ -255,6 +258,9 @@ dialog:focus{outline:none}
 .set legend{font-size:15.5px;color:var(--soft);padding:0;margin:0 0 8px}
 .opts{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}
 .opts button,.opts label{height:46px;border:1px solid var(--hair);border-radius:4px;display:grid;place-items:center;font-size:16px;line-height:1.1;position:relative;cursor:pointer}
+.opts :is(a,.on){height:46px;border:1px solid var(--hair);border-radius:4px;display:grid;place-items:center;font-size:16px;line-height:1.1;text-decoration:none}
+.opts .on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+@media (hover:hover){.opts a:hover{border-color:var(--soft)}}
 .opts input{position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%;cursor:pointer}
 .opts label:has(:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .opts label:has(:focus-visible){outline:2px solid var(--here);outline-offset:2px}
@@ -301,6 +307,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 </head>
 <body>
 <div class="home" id="home">
+ <a class="tongue" href="de/" hreflang="de" lang="de">Deutsch</a>
  <header class="hero">
   <div class="vol"><div class="under" aria-hidden="true"><img src="img/motif1.webp" width="860" height="725" alt="" loading="lazy"><span>Part One</span><b>It’s Not You,<br>It’s the Noise</b><i>Understanding Modern Overwhelm<br>Without Blaming Yourself</i></div><div class="lid"><img src="img/cover-900.webp" srcset="img/cover-520.webp 520w, img/cover-900.webp 900w" sizes="(min-width:900px) 372px, 56vw" width="900" height="1277" alt="Cover of the book: a pencil drawing of overlapping circles around a grey centre." fetchpriority="high"></div></div>
   <div class="intro">
@@ -1623,6 +1630,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
  <fieldset class="set"><legend>Text size</legend><div class="opts"><button type="button" id="sm" aria-label="Smaller text"><span class="a1">A</span></button><output id="sz">100 %</output><button type="button" id="lg" aria-label="Larger text"><span class="a2">A</span></button></div></fieldset>
  <fieldset class="set"><legend>Line spacing</legend><div class="opts"><label><input type="radio" name="lead" value="0">Close</label><label><input type="radio" name="lead" value="1">Normal</label><label><input type="radio" name="lead" value="2">Wide</label></div></fieldset>
  <fieldset class="set"><legend>Reading</legend><div class="opts"><label><input type="radio" name="layout" value="pages">Turn pages</label><label><input type="radio" name="layout" value="scroll">Scroll</label></div></fieldset>
+ <fieldset class="set"><legend>Language</legend><div class="opts"><a id="tongue" href="de/" hreflang="de" lang="de">Deutsch</a><span class="on" lang="en" aria-current="true">English</span></div></fieldset>
 </dialog>
 <script>
 (()=>{'use strict';
@@ -1791,7 +1799,7 @@ async function openAt(w,push,byCover){
   const on=reader.classList.contains('on');if(push){if(on)save();history.replaceState({place:mem.place},'');history.pushState({place:w},'','#'+(w.c||w.s))}
   if(on){if(scroll)land(w);else{let p=pageOf(w);if(spread)p-=p%2;go(p,'fade')}return}
   busy=1;if(!ready)fit();sec=null;const seen=vol.getBoundingClientRect(),anim=!still.matches&&!document.hidden&&push;
-  reader.style.opacity=anim?0:'';reader.classList.add('on');land(w);root.classList.add('reading');vol.classList.toggle('first',facing());
+  reader.style.opacity=anim?0:'';reader.classList.add('on');land(w);if(w.b)anchor=w;root.classList.add('reading');vol.classList.toggle('first',facing());
   if(anim){if(byCover&&!scroll&&seen.bottom>60){scrollTo({top:0,behavior:'instant'});const done=await cover();reader.style.opacity='';home.hidden=true;done()}
     else{await reader.animate([{opacity:0},{opacity:1}],{duration:420,easing:'ease-in-out',fill:'both'}).finished.then(a=>{reader.style.opacity='';a.cancel()}).catch(()=>{})}}
   home.hidden=true;view.focus({preventScroll:true});settle()}
@@ -1829,6 +1837,8 @@ range.addEventListener('pointerleave',e=>{if(!e.buttons)tip.classList.remove('on
 $('#b-toc').addEventListener('click',()=>{const cur=sec;for(const a of $$('a[href^="#"]',toc)){const t=byId(a.getAttribute('href').slice(1));if(!t)continue;const i=$('i',a);if(i)i.textContent=scroll?'':t.at;const li=a.closest('li');if(li){li.classList.toggle('now',t===cur);if(t===cur)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')}}
   toc.showModal();const n=$('li.now',toc);toc.scrollTop=0;if(n)toc.scrollTop=Math.max(0,n.offsetTop-toc.clientHeight*.42)});
 $('#b-show').addEventListener('click',()=>{panel();show.showModal()});
+/* The other language opens at the same paragraph: both editions have the same chapters and paragraphs, and the bookmark is shared */
+const other=$('#tongue'),there=other.getAttribute('href');other.addEventListener('click',()=>{save();other.setAttribute('href',there+(sec?'#'+sec.id:''))});
 for(const d of [toc,show]){d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}});$('.x',d)?.addEventListener('click',()=>d.close())}
 const theme=()=>{const t=root.dataset.theme;$('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--fog').trim();return t};
 const panel=()=>{const i=mem.size??2;$('#sz').textContent=Math.round(SIZE[i]*100)+' %';$('#sm').disabled=!i;$('#lg').disabled=i===SIZE.length-1;for(const [n,v] of [['theme',root.dataset.theme],['lead',String(mem.lead??1)],['layout',scroll?'scroll':'pages']]){const e=$(`input[name=${n}][value="${v}"]`,show);if(e)e.checked=true}};
