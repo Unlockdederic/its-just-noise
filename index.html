@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>It’s Not You, It’s the Noise · E. Hostettler</title>
+<title>It’s Just Noise · E. Hostettler</title>
 <meta name="description" content="A quiet book about loud times, in 54 short chapters with pencil drawings. Read it here in the browser.">
 <meta name="author" content="E. Hostettler">
 <meta name="theme-color" content="#d9dfdf">
 <link rel="canonical" href="https://unlockdederic.github.io/its-not-you-its-the-noise/">
 <meta property="og:type" content="book">
-<meta property="og:title" content="It’s Not You, It’s the Noise">
+<meta property="og:title" content="It’s Just Noise">
 <meta property="og:description" content="A quiet book about loud times, in 54 short chapters with pencil drawings. Read it here in the browser.">
 <meta property="og:url" content="https://unlockdederic.github.io/its-not-you-its-the-noise/">
 <meta property="og:image" content="https://unlockdederic.github.io/its-not-you-its-the-noise/img/share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The cover of the book, with a pencil drawing of loose lines that come together as an arrow.">
+<meta property="og:image:alt" content="The cover of the book, with a pencil drawing of overlapping circles around a grey centre.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon-64.png" sizes="64x64" type="image/png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -23,7 +23,7 @@
 <link rel="preload" as="font" type="font/woff2" href="fonts/literata.woff2" crossorigin>
 <script>document.documentElement.classList.add('js');try{var m=JSON.parse(localStorage.getItem('its-the-noise'))||{};document.documentElement.dataset.theme=m.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'night':'day')}catch(e){}</script>
 <style>
-/* It’s Not You, It’s the Noise: reading page.
+/* It’s Just Noise: reading page.
    Colours: fog around the book, the book's own paper, graphite like the drawings, lavender for "you are here". */
 @font-face{font-family:Literata;src:url(fonts/literata.woff2) format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
 @font-face{font-family:Literata;src:url(fonts/literata-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
@@ -83,9 +83,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .spread .s.imprint .hello{margin-top:calc(var(--ph)*.055)}
 .single .s.imprint .hello{margin-top:calc(var(--ph)*.03)}
 .s.imprint .sig{font:italic 400 1.22em/1.3 var(--title);margin:0;break-before:avoid}
-.js .pages .s.imprint{font-size:calc(var(--fs)*.94)}
+.js .pages .s:is(.imprint,.back){font-size:calc(var(--fs)*.94)}
 @media (max-width:480px){.single .s.imprint .hello{font-size:1.34em}}
 .s.notes p{text-align:left}
+.s.back p:last-child{break-before:avoid}
 .s.notes a{text-decoration-color:var(--here);text-underline-offset:.18em}
 
 /* ---------- first page: the book on the table ---------- */
@@ -165,6 +166,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .js .pages .stop{position:absolute;top:0;width:1px;height:1px;scroll-snap-align:start;scroll-snap-stop:always}
 .js .pages .s{position:absolute;top:0;height:var(--ph);width:var(--pw);padding:var(--mt) var(--mx) var(--mb);column-width:calc(var(--pw) - 2*var(--mx));column-gap:calc(2*var(--mx));column-fill:auto;font-size:var(--fs);line-height:var(--lh);--fig:calc(var(--ph)*.36)}
 .js .pages .s header{padding-top:calc(var(--ph)*.055)}
+.js .pages .s.back header{padding-top:calc(var(--ph)*.012);margin-bottom:1.35em}
 .js .pages.just .s p:not(.lines,.q,.alone,.ps,.pw,.cn,.hello,.sig){text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 3}
 .js .pages.just :is(.notes,.log) p{text-align:left!important;-webkit-hyphens:manual!important;hyphens:manual!important}
 .js .pages .no{position:absolute;bottom:calc(var(--mb)*.38);width:var(--pw);text-align:center;font-size:14.5px;line-height:1;color:var(--soft);font-variant-numeric:tabular-nums;pointer-events:none}
@@ -300,9 +302,9 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <body>
 <div class="home" id="home">
  <header class="hero">
-  <div class="vol"><div class="under" aria-hidden="true"><img src="img/motif1.webp" width="860" height="725" alt="" loading="lazy"><span>Part One</span><b>It’s Just Noise</b><i>Understanding Modern Overwhelm<br>Without Blaming Yourself</i></div><div class="lid"><img src="img/cover-900.webp" srcset="img/cover-520.webp 520w, img/cover-900.webp 900w" sizes="(min-width:900px) 372px, 56vw" width="900" height="1277" alt="Cover of the book: a pencil drawing of loose lines that come together as an arrow." fetchpriority="high"></div></div>
+  <div class="vol"><div class="under" aria-hidden="true"><img src="img/motif1.webp" width="860" height="725" alt="" loading="lazy"><span>Part One</span><b>It’s Not You,<br>It’s the Noise</b><i>Understanding Modern Overwhelm<br>Without Blaming Yourself</i></div><div class="lid"><img src="img/cover-900.webp" srcset="img/cover-520.webp 520w, img/cover-900.webp 900w" sizes="(min-width:900px) 372px, 56vw" width="900" height="1277" alt="Cover of the book: a pencil drawing of overlapping circles around a grey centre." fetchpriority="high"></div></div>
   <div class="intro">
-   <h1 class="vh">It’s Not You, It’s the Noise. A Quiet Book About Loud Times, by E. Hostettler</h1>
+   <h1 class="vh">It’s Just Noise. A Quiet Book About Loud Times, by E. Hostettler</h1>
    <p class="lead">It is a quarter past seven. You come home with a heavy bag in each hand, and someone you love asks what you would like for dinner. Rice or pasta.</p>
    <p class="lead">You cannot say.</p>
    <p class="meta">There is nothing wrong with you. Your hands are full. This book looks into the bags, puts most of them down, and ends up at a small hotel by the sea. It has 54 short chapters with pencil drawings, and each takes about three minutes to read.</p>
@@ -310,7 +312,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
   </div>
  </header>
  <nav class="parts" id="parts" aria-label="Contents">
-  <section class="p" aria-labelledby="h1"><svg aria-hidden="true"></svg><h2 id="h1"><small>Part One</small>It’s Just Noise</h2><p class="ps">Understanding Modern Overwhelm Without Blaming Yourself</p><ol><li data-c="1"><a href="#chapter-1"><span>1</span><b>Your Hands Are Full</b></a></li><li data-c="2"><a href="#chapter-2"><span>2</span><b>Somebody Moved the Weight</b></a></li><li data-c="3"><a href="#chapter-3"><span>3</span><b>You Have Not Lost Your Marbles</b></a></li><li data-c="4"><a href="#chapter-4"><span>4</span><b>The Coffee in the Microwave</b></a></li><li data-c="5"><a href="#chapter-5"><span>5</span><b>At Ease</b></a></li><li data-c="6"><a href="#chapter-6"><span>6</span><b>There Is No Such Thing as Lazy Water</b></a></li><li data-c="7"><a href="#chapter-7"><span>7</span><b>This Lock Is Taken</b></a></li><li data-c="8"><a href="#chapter-8"><span>8</span><b>Sorry for the Late Reply</b></a></li><li data-c="9"><a href="#chapter-9"><span>9</span><b>The Myth of Catching Up</b></a></li><li data-c="10"><a href="#chapter-10"><span>10</span><b>The Bell Has Only One Note</b></a></li><li data-c="11"><a href="#chapter-11"><span>11</span><b>Let It Bounce</b></a></li><li data-c="12"><a href="#chapter-12"><span>12</span><b>Just for Now</b></a></li><li data-c="13"><a href="#chapter-13"><span>13</span><b>You Cannot Stir Water Clear</b></a></li><li data-c="14"><a href="#chapter-14"><span>14</span><b>Nobody Argues with Lavender</b></a></li><li data-c="15"><a href="#chapter-15"><span>15</span><b>Enough for Now</b></a></li></ol></section>
+  <section class="p" aria-labelledby="h1"><svg aria-hidden="true"></svg><h2 id="h1"><small>Part One</small>It’s Not You, It’s the Noise</h2><p class="ps">Understanding Modern Overwhelm Without Blaming Yourself</p><ol><li data-c="1"><a href="#chapter-1"><span>1</span><b>Your Hands Are Full</b></a></li><li data-c="2"><a href="#chapter-2"><span>2</span><b>Somebody Moved the Weight</b></a></li><li data-c="3"><a href="#chapter-3"><span>3</span><b>You Have Not Lost Your Marbles</b></a></li><li data-c="4"><a href="#chapter-4"><span>4</span><b>The Coffee in the Microwave</b></a></li><li data-c="5"><a href="#chapter-5"><span>5</span><b>At Ease</b></a></li><li data-c="6"><a href="#chapter-6"><span>6</span><b>There Is No Such Thing as Lazy Water</b></a></li><li data-c="7"><a href="#chapter-7"><span>7</span><b>This Lock Is Taken</b></a></li><li data-c="8"><a href="#chapter-8"><span>8</span><b>Sorry for the Late Reply</b></a></li><li data-c="9"><a href="#chapter-9"><span>9</span><b>The Myth of Catching Up</b></a></li><li data-c="10"><a href="#chapter-10"><span>10</span><b>The Bell Has Only One Note</b></a></li><li data-c="11"><a href="#chapter-11"><span>11</span><b>Let It Bounce</b></a></li><li data-c="12"><a href="#chapter-12"><span>12</span><b>Just for Now</b></a></li><li data-c="13"><a href="#chapter-13"><span>13</span><b>You Cannot Stir Water Clear</b></a></li><li data-c="14"><a href="#chapter-14"><span>14</span><b>Nobody Argues with Lavender</b></a></li><li data-c="15"><a href="#chapter-15"><span>15</span><b>Enough for Now</b></a></li></ol></section>
   <section class="p" aria-labelledby="h2"><svg aria-hidden="true"></svg><h2 id="h2"><small>Part Two</small>What Actually Matters Right Now</h2><p class="ps">Not Everything Deserves a Decision</p><ol><li data-c="16"><a href="#chapter-16"><span>16</span><b>Your Eyes Are Fine</b></a></li><li data-c="17"><a href="#chapter-17"><span>17</span><b>I Can Hear You Thinking</b></a></li><li data-c="18"><a href="#chapter-18"><span>18</span><b>A Kilo of Feathers</b></a></li><li data-c="19"><a href="#chapter-19"><span>19</span><b>Not So Fast</b></a></li><li data-c="20"><a href="#chapter-20"><span>20</span><b>The Duck Pond and the Sea</b></a></li><li data-c="21"><a href="#chapter-21"><span>21</span><b>Fully Booked</b></a></li><li data-c="22"><a href="#chapter-22"><span>22</span><b>Are There Bears?</b></a></li><li data-c="23"><a href="#chapter-23"><span>23</span><b>Water with a Past</b></a></li><li data-c="24"><a href="#chapter-24"><span>24</span><b>Where Is the Picture?</b></a></li><li data-c="25"><a href="#chapter-25"><span>25</span><b>A Perfectly Good Tick</b></a></li><li data-c="26"><a href="#chapter-26"><span>26</span><b>Two Dots in April</b></a></li><li data-c="27"><a href="#chapter-27"><span>27</span><b>Twenty Years in a Coat Pocket</b></a></li><li data-c="28"><a href="#chapter-28"><span>28</span><b>Two Leaves and a Question Mark</b></a></li><li data-c="29"><a href="#chapter-29"><span>29</span><b>Awake Because of Beige</b></a></li><li data-c="30"><a href="#chapter-30"><span>30</span><b>When Did We Decide?</b></a></li></ol></section>
   <section class="p" aria-labelledby="h3"><svg aria-hidden="true"></svg><h2 id="h3"><small>Part Three</small>Moving Without Force</h2><p class="ps">How Direction Returns When You Stop Pushing</p><ol><li data-c="31"><a href="#chapter-31"><span>31</span><b>It Is Not Raining in Here</b></a></li><li data-c="32"><a href="#chapter-32"><span>32</span><b>Both Belts</b></a></li><li data-c="33"><a href="#chapter-33"><span>33</span><b>It Does Not Know That You Are There</b></a></li><li data-c="34"><a href="#chapter-34"><span>34</span><b>Not Out Yet</b></a></li><li data-c="35"><a href="#chapter-35"><span>35</span><b>The Smallest One Goes First</b></a></li><li data-c="36"><a href="#chapter-36"><span>36</span><b>One More Week</b></a></li><li data-c="37"><a href="#chapter-37"><span>37</span><b>Thank You All for Coming</b></a></li><li data-c="38"><a href="#chapter-38"><span>38</span><b>The Church Has Moved</b></a></li><li data-c="39"><a href="#chapter-39"><span>39</span><b>With the Flat of Your Hand</b></a></li><li data-c="40"><a href="#chapter-40"><span>40</span><b>Nobody Begins in Ink</b></a></li><li data-c="41"><a href="#chapter-41"><span>41</span><b>Nothing Up There</b></a></li><li data-c="42"><a href="#chapter-42"><span>42</span><b>The Man from Room Six</b></a></li><li data-c="43"><a href="#chapter-43"><span>43</span><b>The Same Window, a Little Higher</b></a></li><li data-c="44"><a href="#chapter-44"><span>44</span><b>The Wheel Answered</b></a></li><li data-c="45"><a href="#chapter-45"><span>45</span><b>Click</b></a></li></ol></section>
   <section class="p" aria-labelledby="h4"><svg aria-hidden="true"></svg><h2 id="h4"><small>Part Four</small>Nothing Left to Fix</h2><p class="ps">Living Well Once the Pressure Is Gone</p><ol><li data-c="46"><a href="#chapter-46"><span>46</span><b>Hands on Hips</b></a></li><li data-c="47"><a href="#chapter-47"><span>47</span><b>The Window in Room Seven</b></a></li><li data-c="48"><a href="#chapter-48"><span>48</span><b>Eleven Seconds a Day</b></a></li><li data-c="49"><a href="#chapter-49"><span>49</span><b>Remarks: None</b></a></li><li data-c="50"><a href="#chapter-50"><span>50</span><b>You Can Still Make It</b></a></li><li data-c="51"><a href="#chapter-51"><span>51</span><b>Nobody Is Holding It</b></a></li><li data-c="52"><a href="#chapter-52"><span>52</span><b>The Mountain Does That</b></a></li><li data-c="53"><a href="#chapter-53"><span>53</span><b>Ten Metres Further to the Left</b></a></li><li data-c="54"><a href="#chapter-54"><span>54</span><b>And Then Life Continues</b></a></li></ol></section>
@@ -347,7 +349,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p class="sig">E. Hostettler</p>
 </section>
 
-<section class="s part" id="part-1" aria-labelledby="p1" data-t="It’s Just Noise"><figure><img src="img/motif1.webp" alt="Drawing of circles that overlap around a grey centre." width="860" height="725" loading="lazy" decoding="async" style="--w:38;--r:1.186"></figure><p class="pw">Part One</p><h2 id="p1">It’s Just Noise</h2><p class="ps">Understanding Modern Overwhelm<br>Without Blaming Yourself</p></section>
+<section class="s part" id="part-1" aria-labelledby="p1" data-t="It’s Not You, It’s the Noise"><figure><img src="img/motif1.webp" alt="Drawing of circles that overlap around a grey centre." width="860" height="725" loading="lazy" decoding="async" style="--w:38;--r:1.186"></figure><p class="pw">Part One</p><h2 id="p1">It’s Not You, It’s the Noise</h2><p class="ps">Understanding Modern Overwhelm<br>Without Blaming Yourself</p></section>
 
 <article class="s ch" id="chapter-1" aria-labelledby="c1" data-n="1" data-w="944" data-t="Your Hands Are Full"><header><p class="cn">Chapter 1</p><h3 id="c1">Your Hands Are Full</h3></header>
 <p>It is a quarter past seven, and you are standing at your own front door with a heavy shopping bag in each hand. The key is already in the lock. You try to turn it with two fingers. You try the handle with your elbow. The door stays shut.</p>
@@ -1583,7 +1585,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 <p>That a falling block can knock over one that is half as tall again (<a href="#chapter-35">chapter 35</a>) was shown by the physicist Lorne Whitehead in 1983.</p>
 <p>The farmer who helped his seedlings to grow (<a href="#chapter-46">chapter 46</a>) is described by the Chinese philosopher Mencius, in the first half of his second book.</p></section>
 
-<section class="s notes" id="about" aria-labelledby="ab" data-t="About This Book"><header><h2 id="ab">About This Book</h2></header><p>This book used to be four small ones. The first was about noise, the second about decisions, the third about getting going again, and the fourth about what is left when nothing needs fixing.</p>
+<section class="s notes back" id="about" aria-labelledby="ab" data-t="About This Book"><header><h2 id="ab">About This Book</h2></header><p>This book used to be four small ones. The first was about noise, the second about decisions, the third about getting going again, and the fourth about what is left when nothing needs fixing.</p>
 <p>Side by side, they turned out to be telling the same story. Somebody comes home with heavy bags, puts one of them down, then another, and in the end has a hand free. So the four of them moved in together. On the way they picked up a brother with a drill, a cat, and a hotel by the sea. All of them are invented. Any resemblance to your own kitchen is a coincidence.</p>
 <p>The chapters are short on purpose. Even with full hands, there is room for three minutes.</p>
 <p>These pages are company, not medical advice. If something weighs too much, please talk to a doctor or to somebody you trust.</p></section>
@@ -1604,7 +1606,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
  <div class="dh"><h2 id="toc-h">Contents</h2><button type="button" class="x" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"/></svg></button></div>
  <a class="solo" href="#"><b>Cover</b></a>
  <a class="solo" href="#welcome"><b>Welcome</b></a>
- <h3><a href="#part-1"><span><small>Part One</small>It’s Just Noise</span><i></i></a></h3>
+ <h3><a href="#part-1"><span><small>Part One</small>It’s Not You, It’s the Noise</span><i></i></a></h3>
  <ol><li><a href="#chapter-1"><span>1</span><b>Your Hands Are Full</b><i></i></a></li><li><a href="#chapter-2"><span>2</span><b>Somebody Moved the Weight</b><i></i></a></li><li><a href="#chapter-3"><span>3</span><b>You Have Not Lost Your Marbles</b><i></i></a></li><li><a href="#chapter-4"><span>4</span><b>The Coffee in the Microwave</b><i></i></a></li><li><a href="#chapter-5"><span>5</span><b>At Ease</b><i></i></a></li><li><a href="#chapter-6"><span>6</span><b>There Is No Such Thing as Lazy Water</b><i></i></a></li><li><a href="#chapter-7"><span>7</span><b>This Lock Is Taken</b><i></i></a></li><li><a href="#chapter-8"><span>8</span><b>Sorry for the Late Reply</b><i></i></a></li><li><a href="#chapter-9"><span>9</span><b>The Myth of Catching Up</b><i></i></a></li><li><a href="#chapter-10"><span>10</span><b>The Bell Has Only One Note</b><i></i></a></li><li><a href="#chapter-11"><span>11</span><b>Let It Bounce</b><i></i></a></li><li><a href="#chapter-12"><span>12</span><b>Just for Now</b><i></i></a></li><li><a href="#chapter-13"><span>13</span><b>You Cannot Stir Water Clear</b><i></i></a></li><li><a href="#chapter-14"><span>14</span><b>Nobody Argues with Lavender</b><i></i></a></li><li><a href="#chapter-15"><span>15</span><b>Enough for Now</b><i></i></a></li></ol>
  <h3><a href="#part-2"><span><small>Part Two</small>What Actually Matters Right Now</span><i></i></a></h3>
  <ol><li><a href="#chapter-16"><span>16</span><b>Your Eyes Are Fine</b><i></i></a></li><li><a href="#chapter-17"><span>17</span><b>I Can Hear You Thinking</b><i></i></a></li><li><a href="#chapter-18"><span>18</span><b>A Kilo of Feathers</b><i></i></a></li><li><a href="#chapter-19"><span>19</span><b>Not So Fast</b><i></i></a></li><li><a href="#chapter-20"><span>20</span><b>The Duck Pond and the Sea</b><i></i></a></li><li><a href="#chapter-21"><span>21</span><b>Fully Booked</b><i></i></a></li><li><a href="#chapter-22"><span>22</span><b>Are There Bears?</b><i></i></a></li><li><a href="#chapter-23"><span>23</span><b>Water with a Past</b><i></i></a></li><li><a href="#chapter-24"><span>24</span><b>Where Is the Picture?</b><i></i></a></li><li><a href="#chapter-25"><span>25</span><b>A Perfectly Good Tick</b><i></i></a></li><li><a href="#chapter-26"><span>26</span><b>Two Dots in April</b><i></i></a></li><li><a href="#chapter-27"><span>27</span><b>Twenty Years in a Coat Pocket</b><i></i></a></li><li><a href="#chapter-28"><span>28</span><b>Two Leaves and a Question Mark</b><i></i></a></li><li><a href="#chapter-29"><span>29</span><b>Awake Because of Beige</b><i></i></a></li><li><a href="#chapter-30"><span>30</span><b>When Did We Decide?</b><i></i></a></li></ol>
@@ -1627,7 +1629,7 @@ html:not(.js) :is(.arr,.foot,.edge,.run,.no){display:none}
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const root=document.documentElement,home=$('#home'),reader=$('#reader'),stage=$('#stage'),box=$('#open'),view=$('#view'),book=$('#book'),toc=$('#toc'),show=$('#show'),range=$('#range');
 const still=matchMedia('(prefers-reduced-motion:reduce)'),coarse=matchMedia('(any-pointer:coarse)');
-const clamp=(x,a,b)=>Math.min(b,Math.max(a,x)),BOOK='It’s Not You, It’s the Noise';
+const clamp=(x,a,b)=>Math.min(b,Math.max(a,x)),BOOK='It’s Just Noise';
 const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e};
 
 /* Settings and the place in the book stay in this browser. Nothing is sent anywhere. */
@@ -1714,7 +1716,7 @@ function fit(place){
 /* ---------- where we are: section, paragraph, letter. Survives every change of size. ---------- */
 const letter=(e,o)=>{const w=document.createTreeWalker(e,4);let n,l=null;while((n=w.nextNode())){if(o<n.length){const r=document.createRange();r.setStart(n,o);r.setEnd(n,o+1);return r.getBoundingClientRect()}o-=n.length;l=n}return e.getBoundingClientRect()};
 function place(){
-  if(scroll){const top=view.getBoundingClientRect().top+90;for(const s of secs){const r=s.el.getBoundingClientRect();if(r.bottom<=top)continue;const f=clamp((top-r.top)/r.height,0,1);for(let b=0;b<s.kids.length;b++)if(s.kids[b].getBoundingClientRect().bottom>top)return{s:s.id,b,o:0,f}}return{s:'about',b:0,o:0,f:1}}
+  if(scroll){const top=view.getBoundingClientRect().top+90;for(const s of secs){const r=s.el.getBoundingClientRect();if(r.bottom<=top)continue;const f=clamp((top-r.top)/r.height,0,1);for(let b=0;b<s.kids.length;b++)if(s.kids[b].getBoundingClientRect().bottom>top)return{s:s.id,b,o:0,f}}return{s:secs[secs.length-1].id,b:0,o:0,f:1}}
   const p=spread&&page===0?1:page,s=secAt(p),x=s.el.getBoundingClientRect().left+(p-s.at)*G.pw-1,f=(p-s.at)/s.c;if(p===s.at)return{s:s.id,b:0,o:0,f};
   for(let b=0;b<s.kids.length;b++){const e=s.kids[b];if(edge(e).left>=x)return{s:s.id,b,o:0,f};if(edge(e,1).left<x)continue;
     let lo=0,hi=e.textContent.length-1;while(lo<hi){const m=(lo+hi)>>1;if(letter(e,m).left>=x)hi=m;else lo=m+1}return{s:s.id,b,o:lo,f}}

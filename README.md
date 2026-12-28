@@ -1,4 +1,4 @@
-# It’s Not You, It’s the Noise
+# It’s Just Noise
 
 A Quiet Book About Loud Times, by E. Hostettler.
 
